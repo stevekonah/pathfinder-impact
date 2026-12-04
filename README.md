@@ -178,3 +178,9 @@ Structured reference editor, validated import previews, version history, submiss
 RC10.3: open /v5, sign in, choose Executive intelligence. Approve a reporting selection to populate the dashboard. Annual and lifetime totals must never be added. See docs/V5.0_RC10.3_HANDOVER.md.
 
 RC10.4: Executive intelligence now supports unit-based drill-down and assigned portfolio dashboards. See docs/V5.0_RC10.4_HANDOVER.md.
+
+## RC10.5
+Five-year approved trends and lifetime impact method shares; matched reporting coverage required for annual change. Browser acceptance pending.
+
+## RC10.6
+Annual target dashboard with scoped descendant actuals, gaps and achievement. Existing targets are not approval-versioned; unassigned targets excluded; units require verification. Browser acceptance pending.

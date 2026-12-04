@@ -49,3 +49,9 @@ Executive dashboard: approved annual and provision-year lifetime KPI cards, coun
 
 ## RC10.4
 - Hierarchy breadcrumbs, child-unit comparisons, scoped executive reporting and overlap safeguards.
+
+## RC10.5
+Five-year approved trends and lifetime impact method shares; matched reporting coverage required for annual change. Browser acceptance pending.
+
+## RC10.6
+Annual target dashboard with scoped descendant actuals, gaps and achievement. Existing targets are not approval-versioned; unassigned targets excluded; units require verification. Browser acceptance pending.
