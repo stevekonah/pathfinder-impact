@@ -55,3 +55,9 @@ Five-year approved trends and lifetime impact method shares; matched reporting c
 
 ## RC10.6
 Annual target dashboard with scoped descendant actuals, gaps and achievement. Existing targets are not approval-versioned; unassigned targets excluded; units require verification. Browser acceptance pending.
+
+## RC10.7
+Currency-separated financial dashboard; exact unit/programme cost ratios; no FX or overlap reconciliation. Browser acceptance pending.
+
+## RC10.8
+BF001 benchmark now reads the workbook converted cost coefficient Single Country Set Up!D172 (2022 GBP), rather than reconstructing it from incomplete inputs. All eleven cached output comparisons pass at existing tolerance. This is coefficient-based validation, not independent reconstruction; no engine equation changed.

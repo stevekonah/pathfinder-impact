@@ -37,6 +37,8 @@ from impact_v5.trends import router as trends_router
 app.include_router(trends_router)
 from impact_v5.target_dashboard import router as target_dashboard_router
 app.include_router(target_dashboard_router)
+from impact_v5.finance_dashboard import router as finance_dashboard_router
+app.include_router(finance_dashboard_router)
 
 _tenant = ContextVar("tenant", default=None)
 
@@ -88,7 +90,7 @@ def v5_console():
     with open(os.path.join(ROOT,'static','v5_console.html'),encoding='utf-8') as f:return f.read()
 
 @app.get('/api/health')
-def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc9','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
+def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.8','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
 @app.get('/api/method-categories')
 def categories(): return {'categories':['short_term','lapm','permanent'],'definitions':{'short_term':'Annual service units divided by units required for one year of coverage.','lapm':'Cohort continuation curve with average start/end users per year.','permanent':'Survival-traced cohort with age-out at 50.'}}
 @app.post('/api/calculate')
@@ -681,7 +683,7 @@ async def secure_legacy(request: Request, call_next):
     if path.startswith("/api/") and request.headers.get("authorization"):
         try:
             actor=security.current_user(request.headers.get("authorization"))
-            if actor["role"] in SCOPED and not path.startswith("/api/v5/scoped-workspace/") and not (request.method == "GET" and path.startswith("/api/v5/context/")) and not (request.method == "GET" and path in {"/api/v5/executive","/api/v5/executive-trends","/api/v5/executive-targets"}) and path not in {"/api/v5/me","/api/v5/auth/logout","/api/v5/auth/login","/api/v5/scoped-workspace"}:
+            if actor["role"] in SCOPED and not path.startswith("/api/v5/scoped-workspace/") and not (request.method == "GET" and path.startswith("/api/v5/context/")) and not (request.method == "GET" and path in {"/api/v5/executive","/api/v5/executive-trends","/api/v5/executive-targets","/api/v5/executive-finance"}) and path not in {"/api/v5/me","/api/v5/auth/logout","/api/v5/auth/login","/api/v5/scoped-workspace"}:
                 return JSONResponse({"detail":"Use the assigned-unit workspace; organisation-wide routes are restricted."},status_code=403)
         except HTTPException:
             pass
