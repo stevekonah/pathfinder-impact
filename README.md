@@ -171,3 +171,8 @@ Authenticated country context browser: see docs/V5.0_RC10.1_HANDOVER.md.
 
 ## RC10.2a
 Read-only original workbook archive: 116 worksheets, 339893 stored cells. See docs/V5.0_RC10.2a_HANDOVER.md.
+
+## RC10.2
+Structured reference editor, validated import previews, version history, submission and review, full reference payload snapshots. See docs/V5.0_RC10.2_HANDOVER.md for limitations.
+
+RC10.3: open /v5, sign in, choose Executive intelligence. Approve a reporting selection to populate the dashboard. Annual and lifetime totals must never be added. See docs/V5.0_RC10.3_HANDOVER.md.

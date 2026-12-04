@@ -40,3 +40,9 @@ Country reference search and provenance-preserving read-only country profiles. S
 
 ## RC10.2a
 Added authenticated workbook archive and browser; 45 regression tests passed. Existing calculation references unchanged.
+
+## RC10.2
+Consolidated reference governance release. 48 regression tests passed. See handover for compatibility and acceptance limitations.
+
+## RC10.3
+Executive dashboard: approved annual and provision-year lifetime KPI cards, country/programme/year filters, method contribution bars, portfolio table and organisation-wide workflow/quality counts. Missing CYP factors are flagged as unavailable. Bootstrap validation errors now display field messages. Existing scientific equations unchanged. Uses inherited navy/teal palette; formal brand verification and live browser acceptance outstanding.

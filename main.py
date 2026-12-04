@@ -31,6 +31,8 @@ from impact_v5.integrations import router as integration_router
 app.include_router(integration_router)
 from impact_v5.context import router as context_router
 app.include_router(context_router)
+from impact_v5.executive import router as executive_router
+app.include_router(executive_router)
 
 _tenant = ContextVar("tenant", default=None)
 
@@ -413,6 +415,8 @@ def list_data_profiles(scope:Optional[str]=None,country:Optional[str]=None):
 
 @app.post('/api/data/profiles')
 def save_data_profile(data:dict):
+    from impact_v5.reference_validation import validate
+    validate(data, DATA_KEY_MAP)
     scope=str(data.get('scope','')).lower(); country=str(data.get('country','')).strip(); name=str(data.get('profile_name','')).strip(); actor=(_tenant.get() or {}).get('email') or str(data.get('actor','')).strip() or 'Unspecified user'
     items=data.get('data',[]); note=str(data.get('change_note','')).strip()
     if scope not in DATA_SCOPES: raise HTTPException(422,'Scope must be global, country or method.')
@@ -421,8 +425,9 @@ def save_data_profile(data:dict):
     keys=set()
     for i,item in enumerate(items,1):
         key=str(item.get('key','')).strip()
-        if not key or key in keys: raise HTTPException(422,f'Row {i}: each data key must be present and unique within the profile.')
-        keys.add(key)
+        identity=(key,str(item.get('method_name','')).strip().casefold() if scope=='method' else '')
+        if not key or identity in keys: raise HTTPException(422,f'Row {i}: each data key must be present and unique within the profile.')
+        keys.add(identity)
         if item.get('value') in (None,''): raise HTTPException(422,f'Row {i} ({key}): value is required; use 0 only when zero is the actual value.')
         try:
             if key=='national_mmr_by_year' and isinstance(item['value'],dict):
@@ -440,14 +445,15 @@ def save_data_profile(data:dict):
             vals=item['value'].values() if key=='national_mmr_by_year' and isinstance(item['value'],dict) else ([item['value']] if not isinstance(item['value'],list) else item['value'])
             if any(float(v)<0 for v in vals): raise HTTPException(422,f'Row {i} ({key}): values cannot be negative.')
         if key=='units_per_year' and float(item['value'])<=0: raise HTTPException(422,f'Row {i} ({key}): units_per_year must be greater than zero.')
-    con=db(); pid=str(uuid.uuid4()); version=1
+    con=db(); con.execute('BEGIN IMMEDIATE'); pid=str(uuid.uuid4()); version=1
     if data.get('parent_id'):
         parent=con.execute('SELECT scope,country,profile_name,version FROM data_profiles WHERE id=?',(data['parent_id'],)).fetchone()
         if not parent: con.close(); raise HTTPException(404,'Parent profile not found.')
         if (parent[0],parent[1])!=(scope,country): con.close(); raise HTTPException(422,'A new version must retain the same scope and country.')
-        name=name or parent[2]
+        name=parent[2]
         version=con.execute('SELECT COALESCE(MAX(version),0)+1 FROM data_profiles WHERE scope=? AND country=? COLLATE NOCASE AND profile_name=?',(scope,country,name)).fetchone()[0]
     if not name: con.close(); raise HTTPException(422,'Profile name is required.')
+    version=con.execute('SELECT COALESCE(MAX(version),0)+1 FROM data_profiles WHERE scope=? AND country=? COLLATE NOCASE AND profile_name=?',(scope,country,name)).fetchone()[0]
     if scope=='method' and any(not str(x.get('method_name','')).strip() for x in items): con.close(); raise HTTPException(422,'Method profiles require a method_name on each method-specific data row.')
     now=datetime.now(timezone.utc).isoformat(); payload=json.dumps(items)
     con.execute('INSERT INTO data_profiles VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',(pid,scope,country,name,version,'draft',payload,now,actor,None,None,note))
@@ -456,15 +462,39 @@ def save_data_profile(data:dict):
 
 @app.post('/api/data/profiles/{profile_id}/approve')
 def approve_data_profile(profile_id:str,data:dict):
-    actor=(_tenant.get() or {}).get('email') or str(data.get('actor','')).strip() or 'Unspecified approver'; con=db()
+    actor=(_tenant.get() or {}).get('email') or str(data.get('actor','')).strip() or 'Unspecified approver'; con=db(); con.execute('BEGIN IMMEDIATE')
     row=con.execute('SELECT scope,country,profile_name,version,status FROM data_profiles WHERE id=?',(profile_id,)).fetchone()
     if not row: con.close(); raise HTTPException(404,'Profile not found.')
-    if row[4]!='draft': con.close(); raise HTTPException(409,'Only draft profiles can be approved.')
+    if row[4] not in ('draft','submitted'): con.close(); raise HTTPException(409,'Only draft or submitted profiles can be approved.')
+    if row[4]=='submitted' and con.execute('SELECT created_by FROM data_profiles WHERE id=?',(profile_id,)).fetchone()[0]==actor: con.close(); raise HTTPException(409,'Independent reviewer required.')
     # Retire the prior approved profile for the same scope/country, preserving history.
     con.execute("UPDATE data_profiles SET status='superseded' WHERE scope=? AND country=? COLLATE NOCASE AND status='approved'",(row[0],row[1]))
     now=datetime.now(timezone.utc).isoformat(); con.execute("UPDATE data_profiles SET status='approved',approved_at=?,approved_by=? WHERE id=?",(now,actor,profile_id))
     con.execute('INSERT INTO data_audit(profile_id,action,actor,timestamp,details) VALUES (?,?,?,?,?)',(profile_id,'approved',actor,now,json.dumps({'scope':row[0],'country':row[1],'version':row[3]})))
     con.commit(); con.close(); return {'id':profile_id,'status':'approved','approved_at':now,'approved_by':actor}
+
+@app.post('/api/data/profiles/{profile_id}/submit')
+def submit_reference(profile_id:str):
+    return reference_transition(profile_id,'draft','submitted')
+
+@app.post('/api/data/profiles/{profile_id}/return')
+def return_reference(profile_id:str):
+    return reference_transition(profile_id,'submitted','returned')
+
+def reference_transition(pid, before, after):
+    actor=(_tenant.get() or {}).get('email','Local user')
+    con=db()
+    try:
+        con.execute('BEGIN IMMEDIATE')
+        row=con.execute('SELECT status,created_by FROM data_profiles WHERE id=?',(pid,)).fetchone()
+        if not row: raise HTTPException(404,'Profile not found')
+        if row[0]!=before: raise HTTPException(409,'Invalid transition')
+        if after=='returned' and row[1]==actor: raise HTTPException(409,'Independent reviewer required')
+        con.execute('UPDATE data_profiles SET status=? WHERE id=?',(after,pid))
+        con.execute('INSERT INTO data_audit(profile_id,action,actor,timestamp,details) VALUES (?,?,?,?,?)',(pid,after,actor,datetime.now(timezone.utc).isoformat(),'{}'))
+        con.commit()
+        return {'id':pid,'status':after}
+    finally: con.close()
 
 @app.get('/api/data/profiles/{profile_id}')
 def get_data_profile(profile_id:str):
@@ -494,29 +524,40 @@ def data_template():
 @app.post('/api/data/import')
 async def import_secondary_data(file:UploadFile=File(...)):
     import csv,io
-    raw=await file.read(); filename=(file.filename or '').lower()
+    raw=await file.read(5*1024*1024+1)
+    if len(raw)>5*1024*1024: raise HTTPException(413,'Import exceeds 5 MB')
+    import hashlib
+    digest=hashlib.sha256(raw).hexdigest()
+    filename=(file.filename or '').lower()
     required=['scope','country','profile_name','key','value','unit','reference_year','source']
     try:
         if filename.endswith('.xlsx'):
             from openpyxl import load_workbook
             wb=load_workbook(io.BytesIO(raw),data_only=True,read_only=True); ws=wb['Secondary Data'] if 'Secondary Data' in wb.sheetnames else wb.active
-            values=list(ws.iter_rows(values_only=True)); headers=[str(x).strip() if x is not None else '' for x in values[0]]; records=[dict(zip(headers,r)) for r in values[1:] if any(x is not None for x in r)]
+            ws.reset_dimensions(); values=list(__import__('itertools').islice(ws.iter_rows(values_only=True),2002)); wb.close(); headers=[str(x).strip() if x is not None else '' for x in values[0]]; records=[dict(zip(headers,r)) for r in values[1:] if any(x is not None for x in r)]
         elif filename.endswith('.csv'):
             records=list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
         else: raise ValueError('Upload an .xlsx or .csv file.')
+        if len(records)>2000: raise ValueError('Maximum 2000 rows')
         missing=[x for x in required if x not in (records[0].keys() if records else [])]
         if missing: raise ValueError('Missing columns: '+', '.join(missing))
         groups={}
         for r in records:
-            if str(r.get('key','')).strip()=='' or r.get('value') in (None,''): continue
+            if r.get('value') in (None,''):
+                if not str(r.get('source') or '').strip() and not str(r.get('reference_year') or '').strip(): continue
+                raise ValueError('Missing value in populated import row')
+            if not str(r.get('key') or '').strip(): raise ValueError('Missing parameter key')
             scope=str(r['scope']).strip().lower(); country=str(r.get('country') or '').strip(); name=str(r['profile_name']).strip()
             g=(scope,country,name); 
             key=str(r['key']).strip(); val=r['value']
-            if key in {'continuation','annual_survival'} and isinstance(val,str): val=[float(x.strip()) for x in val.split(',') if x.strip()]
-            if key=='national_mmr_by_year' and isinstance(val,str) and ':' in val: val={int(y.strip()):float(v.strip()) for y,v in (x.split(':',1) for x in val.split(',') if ':' in x)}
-            groups.setdefault(g,[]).append({'key':key,'value':val,'unit':str(r['unit']),'reference_year':str(r['reference_year']),'source':str(r['source']),'effective_date':str(r.get('effective_date') or ''),'notes':str(r.get('notes') or ''),'method_name':str(r.get('method_name') or '')})
+            if key in {'continuation','annual_survival'} and isinstance(val,str) and not val.strip().startswith('['): val=[float(x.strip()) for x in val.split(',') if x.strip()]
+            if key=='national_mmr_by_year' and isinstance(val,str) and ':' in val and not val.strip().startswith('{'): val={int(y.strip()):float(v.strip()) for y,v in (x.split(':',1) for x in val.split(',') if ':' in x)}
+            groups.setdefault(g,[]).append({'key':key,'value':val,'unit':str(r['unit']),'reference_year':str(r['reference_year']),'source':str(r['source']),'effective_date':str(r.get('effective_date') or ''),'notes':str(r.get('notes') or ''),'method_name':str(r.get('method_name') or ''),'import_sha256':digest,'import_filename':file.filename})
         if not groups: raise ValueError('No data rows found.')
-        return {'status':'parsed_for_review','groups':[{'scope':g[0],'country':g[1],'profile_name':g[2],'data':v,'row_count':len(v)} for g,v in groups.items()], 'note':'Import is not active until each profile is saved as a draft and explicitly approved.'}
+        from impact_v5.reference_validation import validate
+        previews=[validate({'scope':g[0],'country':g[1],'profile_name':g[2],'data':v,'row_count':len(v)},DATA_KEY_MAP) for g,v in groups.items()]
+        return {'status':'parsed_for_review','sha256':digest,'groups':previews, 'note':'Import is not active until each profile is saved as a draft and explicitly approved.'}
+    except HTTPException: raise
     except Exception as e: raise HTTPException(400,str(e))
 
 @app.get('/api/data/audit')
@@ -592,7 +633,7 @@ def _apply_approved_profiles(req:RunRequest):
                 for method in req.methods:
                     if method.method_name.strip().casefold()==target:
                         setattr(method,method_map[key],value); used=True
-        if used: snapshots.append({'profile_id':pid,'scope':scope,'country':country,'profile_name':name,'version':version,'approved_at':approved_at,'approved_by':approved_by})
+        if used: snapshots.append({'profile_id':pid,'scope':scope,'country':country,'profile_name':name,'version':version,'approved_at':approved_at,'approved_by':approved_by,'data':items})
     return snapshots
 
 
@@ -648,7 +689,7 @@ async def secure_legacy(request: Request, call_next):
         user = security.current_user(request.headers.get('authorization'))
         if path.startswith('/api/data/') or path.startswith('/api/reference/'):
             if request.method != 'GET':
-                roles = {'org_admin', 'approver'} if path.endswith('/approve') else {'org_admin', 'mel_officer', 'programme_manager'}
+                roles = {'org_admin', 'approver'} if path.endswith(('/approve','/return')) else {'org_admin', 'mel_officer', 'programme_manager'}
                 if user['role'] not in roles:
                     raise HTTPException(403, 'Role not authorised for reference data action.')
             token = _tenant.set(user)
