@@ -46,3 +46,6 @@ Consolidated reference governance release. 48 regression tests passed. See hando
 
 ## RC10.3
 Executive dashboard: approved annual and provision-year lifetime KPI cards, country/programme/year filters, method contribution bars, portfolio table and organisation-wide workflow/quality counts. Missing CYP factors are flagged as unavailable. Bootstrap validation errors now display field messages. Existing scientific equations unchanged. Uses inherited navy/teal palette; formal brand verification and live browser acceptance outstanding.
+
+## RC10.4
+- Hierarchy breadcrumbs, child-unit comparisons, scoped executive reporting and overlap safeguards.

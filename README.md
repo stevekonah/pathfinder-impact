@@ -176,3 +176,5 @@ Read-only original workbook archive: 116 worksheets, 339893 stored cells. See do
 Structured reference editor, validated import previews, version history, submission and review, full reference payload snapshots. See docs/V5.0_RC10.2_HANDOVER.md for limitations.
 
 RC10.3: open /v5, sign in, choose Executive intelligence. Approve a reporting selection to populate the dashboard. Annual and lifetime totals must never be added. See docs/V5.0_RC10.3_HANDOVER.md.
+
+RC10.4: Executive intelligence now supports unit-based drill-down and assigned portfolio dashboards. See docs/V5.0_RC10.4_HANDOVER.md.

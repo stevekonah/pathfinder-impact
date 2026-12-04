@@ -1,0 +1,4 @@
+..................................................                       [100%]
+50 passed in 5.70s
+
+JavaScript syntax and Python compilation passed.

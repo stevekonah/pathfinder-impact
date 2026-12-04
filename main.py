@@ -677,7 +677,7 @@ async def secure_legacy(request: Request, call_next):
     if path.startswith("/api/") and request.headers.get("authorization"):
         try:
             actor=security.current_user(request.headers.get("authorization"))
-            if actor["role"] in SCOPED and not path.startswith("/api/v5/scoped-workspace/") and not (request.method == "GET" and path.startswith("/api/v5/context/")) and path not in {"/api/v5/me","/api/v5/auth/logout","/api/v5/auth/login","/api/v5/scoped-workspace"}:
+            if actor["role"] in SCOPED and not path.startswith("/api/v5/scoped-workspace/") and not (request.method == "GET" and path.startswith("/api/v5/context/")) and not (request.method == "GET" and path == "/api/v5/executive") and path not in {"/api/v5/me","/api/v5/auth/logout","/api/v5/auth/login","/api/v5/scoped-workspace"}:
                 return JSONResponse({"detail":"Use the assigned-unit workspace; organisation-wide routes are restricted."},status_code=403)
         except HTTPException:
             pass
