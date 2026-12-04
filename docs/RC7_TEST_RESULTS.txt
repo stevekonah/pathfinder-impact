@@ -1,0 +1,4 @@
+......................................                                   [100%]
+38 passed in 3.44s
+Python compilation and both console JavaScript syntax checks passed.
+Browser acceptance attempted: BLOCKED by Chromium ERR_BLOCKED_BY_ADMINISTRATOR on localhost. No browser acceptance claimed.

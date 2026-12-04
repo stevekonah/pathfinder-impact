@@ -1,0 +1,24 @@
+{
+  "project_name": "Illustrative Uganda FP programme",
+  "country": "Uganda",
+  "start_year": 2024,
+  "end_year": 2026,
+  "setup": {
+    "comparison_pregnancy_rate": 0.44,
+    "abortion_share": 0.2993306762,
+    "miscarriages_per_abortion": 0.0660966233,
+    "miscarriages_per_late_pregnancy": 0.2017654477,
+    "stillbirth_rate_per_1000": 14.4,
+    "national_mmr_by_year": {"2024":189,"2025":180,"2026":171},
+    "unsafe_abortion_share": 0.760836,
+    "unsafe_abortion_mmr_ratio": 0.644876,
+    "maternal_yll_per_death": 58.9827,
+    "maternal_yld_to_yll_ratio": 0.2768058,
+    "pbi_deaths_per_birth": 0.0423734,
+    "pbi_yll_per_death": 84.55
+  },
+  "methods": [
+    {"method_name":"Condoms, free","category":"short_term","services":{"2024":98000,"2025":98000,"2026":98000},"wastage_rate":0,"units_per_year":98,"effectiveness":0.82,"adopter_share":0.4,"continuer_share":0.35,"provider_changer_share":0.25},
+    {"method_name":"Five-year implant","category":"lapm","services":{"2024":1000,"2025":1000,"2026":1000},"wastage_rate":0,"continuation":[1,0.87,0.76,0.67,0.58,0.51],"duration_years":5,"median_age":30,"adopter_share":0.4,"continuer_share":0.35,"provider_changer_share":0.25}
+  ]
+}

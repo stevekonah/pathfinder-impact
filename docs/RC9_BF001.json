@@ -1,0 +1,99 @@
+{
+  "source": "impact-26_Burkina Data.xlsb",
+  "sha256": "558758ae0aa7ad83c693dd79c3bab6f982af143867d31d6d6497ce058035d2c4",
+  "limitations": [
+    "Female sterilisation uses workbook intermediate cohort survival, not independently reconstructed life tables. Maternal risk uses workbook intermediate year-specific coefficients; not independent end-to-end parity.",
+    "SDM uses provisional LAPM pathway.",
+    "Cached Excel outputs not recalculated."
+  ],
+  "checks": [
+    {
+      "metric": "pregnancies_averted",
+      "excel_cell": "Results_Impacts!C19",
+      "expected": 26426.013955985316,
+      "actual": 26426.56739494193,
+      "difference": 0.5534389566128084,
+      "status": "pass"
+    },
+    {
+      "metric": "births_averted",
+      "excel_cell": "Results_Impacts!C20",
+      "expected": 12105.815732809935,
+      "actual": 12106.069264426142,
+      "difference": 0.25353161620660103,
+      "status": "pass"
+    },
+    {
+      "metric": "abortions_averted",
+      "excel_cell": "Results_Impacts!C21",
+      "expected": 10862.765640108495,
+      "actual": 10862.993138576172,
+      "difference": 0.2274984676769236,
+      "status": "pass"
+    },
+    {
+      "metric": "maternal_deaths_averted",
+      "excel_cell": "Results_Impacts!C23",
+      "expected": 34.616885572532276,
+      "actual": 34.617536724255785,
+      "difference": 0.0006511517235097131,
+      "status": "pass"
+    },
+    {
+      "metric": "child_deaths_averted",
+      "excel_cell": "Results_Impacts!C24",
+      "expected": 586.8183280401928,
+      "actual": 586.8306177530391,
+      "difference": 0.01228971284626823,
+      "status": "pass"
+    },
+    {
+      "metric": "unsafe_abortions_averted",
+      "excel_cell": "Results_Impacts!C25",
+      "expected": 9208.00321468573,
+      "actual": 9208.19605752991,
+      "difference": 0.1928428441806318,
+      "status": "pass"
+    },
+    {
+      "metric": "maternal_dalys_averted",
+      "excel_cell": "Results_Impacts!C27",
+      "expected": 2150.3201672549317,
+      "actual": 2150.360615280796,
+      "difference": 0.0404480258644071,
+      "status": "pass"
+    },
+    {
+      "metric": "child_dalys_averted",
+      "excel_cell": "Results_Impacts!C28",
+      "expected": 49615.489635798294,
+      "actual": 49616.528731019454,
+      "difference": 1.0390952211600961,
+      "status": "pass"
+    },
+    {
+      "metric": "total_dalys_averted",
+      "excel_cell": "Results_Impacts!C29",
+      "expected": 51765.80980305323,
+      "actual": 51766.88934630025,
+      "difference": 1.0795432470258675,
+      "status": "pass"
+    },
+    {
+      "metric": "healthcare_costs_saved",
+      "excel_cell": "Results_Impacts!C30",
+      "expected": 1275296.8761960547,
+      "actual": 1082637.7921442448,
+      "difference": -192659.08405180997,
+      "status": "fail"
+    },
+    {
+      "metric": "cyp",
+      "excel_cell": "Results_Impacts!C32",
+      "expected": 54777.149999999994,
+      "actual": 54777.149999999994,
+      "difference": 0.0,
+      "status": "pass"
+    }
+  ]
+}

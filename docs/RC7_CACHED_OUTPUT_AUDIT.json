@@ -1,0 +1,36 @@
+{
+  "sha256": "cc07b0aeb5f2720a8a91156645461f40fd040b8f313c5e4ba44ee7e5aab236e8",
+  "scope": "Rows 5-30, columns B:AF, cached values only; no recalculation or equivalence claim",
+  "sheets": [
+    {
+      "sheet": "Total CYPs",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    },
+    {
+      "sheet": "Total User Numbers",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    },
+    {
+      "sheet": "Total Preg Averted",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    },
+    {
+      "sheet": "Total Births Averted",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    },
+    {
+      "sheet": "Total Maternal Deaths Aver_FP",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    },
+    {
+      "sheet": "Total DALYs Averted_FP",
+      "numeric_cells": 775,
+      "nonzero_cells": 0
+    }
+  ]
+}

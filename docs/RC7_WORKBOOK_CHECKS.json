@@ -1,0 +1,367 @@
+{
+  "source": "impact-26_external_-august2023.xlsb",
+  "sha256": "cc07b0aeb5f2720a8a91156645461f40fd040b8f313c5e4ba44ee7e5aab236e8",
+  "scope": "Cached workbook parameters; independently calculated synthetic expectations, not cached workbook output comparison",
+  "checks": [
+    {
+      "method": "Condoms- free",
+      "cells": "Single Country Set Up!D86:G86",
+      "metric": "users",
+      "expected": 10.204081632653061,
+      "actual": 10.204081632653061,
+      "passed": true
+    },
+    {
+      "method": "Condoms- free",
+      "cells": "Single Country Set Up!D86:G86",
+      "metric": "pregnancies_averted",
+      "expected": 2.653061224489795,
+      "actual": 2.6530612244897953,
+      "passed": true
+    },
+    {
+      "method": "Condoms- free",
+      "cells": "Single Country Set Up!D86:G86",
+      "metric": "cyp",
+      "expected": 8.333333333333334,
+      "actual": 8.333333333333334,
+      "passed": true
+    },
+    {
+      "method": "Condoms- paid",
+      "cells": "Single Country Set Up!D87:G87",
+      "metric": "users",
+      "expected": 10.204081632653061,
+      "actual": 10.204081632653061,
+      "passed": true
+    },
+    {
+      "method": "Condoms- paid",
+      "cells": "Single Country Set Up!D87:G87",
+      "metric": "pregnancies_averted",
+      "expected": 2.653061224489795,
+      "actual": 2.6530612244897953,
+      "passed": true
+    },
+    {
+      "method": "Condoms- paid",
+      "cells": "Single Country Set Up!D87:G87",
+      "metric": "cyp",
+      "expected": 8.333333333333334,
+      "actual": 8.333333333333334,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- free",
+      "cells": "Single Country Set Up!D88:G88",
+      "metric": "users",
+      "expected": 10.204081632653061,
+      "actual": 10.204081632653061,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- free",
+      "cells": "Single Country Set Up!D88:G88",
+      "metric": "pregnancies_averted",
+      "expected": 2.346938775510204,
+      "actual": 2.3469387755102042,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- free",
+      "cells": "Single Country Set Up!D88:G88",
+      "metric": "cyp",
+      "expected": 8.333333333333334,
+      "actual": 8.333333333333334,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- paid",
+      "cells": "Single Country Set Up!D89:G89",
+      "metric": "users",
+      "expected": 10.204081632653061,
+      "actual": 10.204081632653061,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- paid",
+      "cells": "Single Country Set Up!D89:G89",
+      "metric": "pregnancies_averted",
+      "expected": 2.346938775510204,
+      "actual": 2.3469387755102042,
+      "passed": true
+    },
+    {
+      "method": "Female condoms- paid",
+      "cells": "Single Country Set Up!D89:G89",
+      "metric": "cyp",
+      "expected": 8.333333333333334,
+      "actual": 8.333333333333334,
+      "passed": true
+    },
+    {
+      "method": "Pills",
+      "cells": "Single Country Set Up!D90:G90",
+      "metric": "users",
+      "expected": 76.92307692307692,
+      "actual": 76.92307692307692,
+      "passed": true
+    },
+    {
+      "method": "Pills",
+      "cells": "Single Country Set Up!D90:G90",
+      "metric": "pregnancies_averted",
+      "expected": 26.92307692307692,
+      "actual": 26.923076923076923,
+      "passed": true
+    },
+    {
+      "method": "Pills",
+      "cells": "Single Country Set Up!D90:G90",
+      "metric": "cyp",
+      "expected": 66.66666666666667,
+      "actual": 66.66666666666667,
+      "passed": true
+    },
+    {
+      "method": "Diaphragm",
+      "cells": "Single Country Set Up!D91:G91",
+      "metric": "users",
+      "expected": 1000.0,
+      "actual": 1000.0,
+      "passed": true
+    },
+    {
+      "method": "Diaphragm",
+      "cells": "Single Country Set Up!D91:G91",
+      "metric": "pregnancies_averted",
+      "expected": 319.99999999999994,
+      "actual": 320.0,
+      "passed": true
+    },
+    {
+      "method": "Diaphragm",
+      "cells": "Single Country Set Up!D91:G91",
+      "metric": "cyp",
+      "expected": 1000.0,
+      "actual": 1000.0,
+      "passed": true
+    },
+    {
+      "method": "Foam tablets",
+      "cells": "Single Country Set Up!D92:G92",
+      "metric": "users",
+      "expected": 10.204081632653061,
+      "actual": 10.204081632653061,
+      "passed": true
+    },
+    {
+      "method": "Foam tablets",
+      "cells": "Single Country Set Up!D92:G92",
+      "metric": "pregnancies_averted",
+      "expected": 2.6530612244897958,
+      "actual": 2.6530612244897966,
+      "passed": true
+    },
+    {
+      "method": "Foam tablets",
+      "cells": "Single Country Set Up!D92:G92",
+      "metric": "cyp",
+      "expected": 8.333333333333334,
+      "actual": 8.333333333333334,
+      "passed": true
+    },
+    {
+      "method": "1-month injectables",
+      "cells": "Single Country Set Up!D93:G93",
+      "metric": "users",
+      "expected": 83.33333333333333,
+      "actual": 83.33333333333333,
+      "passed": true
+    },
+    {
+      "method": "1-month injectables",
+      "cells": "Single Country Set Up!D93:G93",
+      "metric": "pregnancies_averted",
+      "expected": 31.666666666666657,
+      "actual": 31.66666666666666,
+      "passed": true
+    },
+    {
+      "method": "1-month injectables",
+      "cells": "Single Country Set Up!D93:G93",
+      "metric": "cyp",
+      "expected": 76.92307692307693,
+      "actual": 76.92307692307693,
+      "passed": true
+    },
+    {
+      "method": "2-month injectables",
+      "cells": "Single Country Set Up!D94:G94",
+      "metric": "users",
+      "expected": 166.66666666666666,
+      "actual": 166.66666666666666,
+      "passed": true
+    },
+    {
+      "method": "2-month injectables",
+      "cells": "Single Country Set Up!D94:G94",
+      "metric": "pregnancies_averted",
+      "expected": 63.333333333333314,
+      "actual": 63.33333333333332,
+      "passed": true
+    },
+    {
+      "method": "2-month injectables",
+      "cells": "Single Country Set Up!D94:G94",
+      "metric": "cyp",
+      "expected": 166.66666666666666,
+      "actual": 166.66666666666666,
+      "passed": true
+    },
+    {
+      "method": "3-month injectables",
+      "cells": "Single Country Set Up!D95:G95",
+      "metric": "users",
+      "expected": 250.0,
+      "actual": 250.0,
+      "passed": true
+    },
+    {
+      "method": "3-month injectables",
+      "cells": "Single Country Set Up!D95:G95",
+      "metric": "pregnancies_averted",
+      "expected": 94.99999999999997,
+      "actual": 94.99999999999999,
+      "passed": true
+    },
+    {
+      "method": "3-month injectables",
+      "cells": "Single Country Set Up!D95:G95",
+      "metric": "cyp",
+      "expected": 250.0,
+      "actual": 250.0,
+      "passed": true
+    },
+    {
+      "method": "Vaginal ring",
+      "cells": "Single Country Set Up!D96:G96",
+      "metric": "users",
+      "expected": 76.92307692307692,
+      "actual": 76.92307692307692,
+      "passed": true
+    },
+    {
+      "method": "Vaginal ring",
+      "cells": "Single Country Set Up!D96:G96",
+      "metric": "pregnancies_averted",
+      "expected": 26.92307692307692,
+      "actual": 26.923076923076923,
+      "passed": true
+    },
+    {
+      "method": "Vaginal ring",
+      "cells": "Single Country Set Up!D96:G96",
+      "metric": "cyp",
+      "expected": 66.66666666666667,
+      "actual": 66.66666666666667,
+      "passed": true
+    },
+    {
+      "method": "Contraceptive Patch",
+      "cells": "Single Country Set Up!D97:G97",
+      "metric": "users",
+      "expected": 76.92307692307692,
+      "actual": 76.92307692307692,
+      "passed": true
+    },
+    {
+      "method": "Contraceptive Patch",
+      "cells": "Single Country Set Up!D97:G97",
+      "metric": "pregnancies_averted",
+      "expected": 26.92307692307692,
+      "actual": 26.923076923076923,
+      "passed": true
+    },
+    {
+      "method": "Contraceptive Patch",
+      "cells": "Single Country Set Up!D97:G97",
+      "metric": "cyp",
+      "expected": 66.66666666666667,
+      "actual": 66.66666666666667,
+      "passed": true
+    },
+    {
+      "method": "Standard Days Method (SDM)",
+      "cells": "Single Country Set Up!D98:G98",
+      "metric": "users",
+      "expected": 1000.0,
+      "actual": 1000.0,
+      "passed": true
+    },
+    {
+      "method": "Standard Days Method (SDM)",
+      "cells": "Single Country Set Up!D98:G98",
+      "metric": "pregnancies_averted",
+      "expected": 199.99999999999994,
+      "actual": 200.0,
+      "passed": true
+    },
+    {
+      "method": "Standard Days Method (SDM)",
+      "cells": "Single Country Set Up!D98:G98",
+      "metric": "cyp",
+      "expected": 1500.0,
+      "actual": 1500.0,
+      "passed": true
+    },
+    {
+      "method": "Lactational Amenorrhea Method (LAM)",
+      "cells": "Single Country Set Up!D99:G99",
+      "metric": "users",
+      "expected": 1000.0,
+      "actual": 1000.0,
+      "passed": true
+    },
+    {
+      "method": "Lactational Amenorrhea Method (LAM)",
+      "cells": "Single Country Set Up!D99:G99",
+      "metric": "pregnancies_averted",
+      "expected": 219.99999999999997,
+      "actual": 220.00000000000003,
+      "passed": true
+    },
+    {
+      "method": "Lactational Amenorrhea Method (LAM)",
+      "cells": "Single Country Set Up!D99:G99",
+      "metric": "cyp",
+      "expected": 250.0,
+      "actual": 250.0,
+      "passed": true
+    },
+    {
+      "method": "Emergency contraception (EC)",
+      "cells": "Single Country Set Up!D100:G100",
+      "metric": "users",
+      "expected": 83.33333333333333,
+      "actual": 83.33333333333333,
+      "passed": true
+    },
+    {
+      "method": "Emergency contraception (EC)",
+      "cells": "Single Country Set Up!D100:G100",
+      "metric": "pregnancies_averted",
+      "expected": 15.833333333333329,
+      "actual": 15.833333333333332,
+      "passed": true
+    },
+    {
+      "method": "Emergency contraception (EC)",
+      "cells": "Single Country Set Up!D100:G100",
+      "metric": "cyp",
+      "expected": 50.0,
+      "actual": 50.0,
+      "passed": true
+    }
+  ]
+}

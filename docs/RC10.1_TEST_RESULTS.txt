@@ -1,0 +1,4 @@
+...........................................                              [100%]
+43 passed in 4.26s
+JavaScript syntax: passed
+Python compilation: passed

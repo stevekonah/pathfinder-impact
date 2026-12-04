@@ -1,0 +1,99 @@
+{
+  "source": "impact-26_Burkina Data.xlsb",
+  "sha256": "558758ae0aa7ad83c693dd79c3bab6f982af143867d31d6d6497ce058035d2c4",
+  "limitations": [
+    "Permanent method pregnancy impact excluded pending survival reconciliation; CYP included.",
+    "SDM uses provisional LAPM pathway.",
+    "Cached Excel outputs not recalculated."
+  ],
+  "checks": [
+    {
+      "metric": "pregnancies_averted",
+      "excel_cell": "Results_Impacts!C19",
+      "expected": 26426.013955985316,
+      "actual": 26423.463094290277,
+      "difference": -2.5508616950392025,
+      "status": "pass"
+    },
+    {
+      "metric": "births_averted",
+      "excel_cell": "Results_Impacts!C20",
+      "expected": 12105.815732809935,
+      "actual": 12104.6471773974,
+      "difference": -1.1685554125342605,
+      "status": "pass"
+    },
+    {
+      "metric": "abortions_averted",
+      "excel_cell": "Results_Impacts!C21",
+      "expected": 10862.765640108495,
+      "actual": 10861.717074372486,
+      "difference": -1.0485657360095502,
+      "status": "pass"
+    },
+    {
+      "metric": "maternal_deaths_averted",
+      "excel_cell": "Results_Impacts!C23",
+      "expected": 34.616885572532276,
+      "actual": null,
+      "difference": null,
+      "status": "not_calculated"
+    },
+    {
+      "metric": "child_deaths_averted",
+      "excel_cell": "Results_Impacts!C24",
+      "expected": 586.8183280401928,
+      "actual": 586.7616833870325,
+      "difference": -0.05664465316033329,
+      "status": "pass"
+    },
+    {
+      "metric": "unsafe_abortions_averted",
+      "excel_cell": "Results_Impacts!C25",
+      "expected": 9208.00321468573,
+      "actual": 9207.11438057222,
+      "difference": -0.8888341135098017,
+      "status": "pass"
+    },
+    {
+      "metric": "maternal_dalys_averted",
+      "excel_cell": "Results_Impacts!C27",
+      "expected": 2150.3201672549317,
+      "actual": null,
+      "difference": null,
+      "status": "not_calculated"
+    },
+    {
+      "metric": "child_dalys_averted",
+      "excel_cell": "Results_Impacts!C28",
+      "expected": 49615.489635798294,
+      "actual": 49610.70033037359,
+      "difference": -4.789305424703343,
+      "status": "pass"
+    },
+    {
+      "metric": "total_dalys_averted",
+      "excel_cell": "Results_Impacts!C29",
+      "expected": 51765.80980305323,
+      "actual": null,
+      "difference": null,
+      "status": "not_calculated"
+    },
+    {
+      "metric": "healthcare_costs_saved",
+      "excel_cell": "Results_Impacts!C30",
+      "expected": 1275296.8761960547,
+      "actual": 1082510.6158389219,
+      "difference": -192786.26035713288,
+      "status": "fail"
+    },
+    {
+      "metric": "cyp",
+      "excel_cell": "Results_Impacts!C32",
+      "expected": 54777.149999999994,
+      "actual": 54777.149999999994,
+      "difference": 0.0,
+      "status": "pass"
+    }
+  ]
+}

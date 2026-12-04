@@ -1,0 +1,712 @@
+{
+  "source": {
+    "source_file": "impact-26_external_-august2023.xlsb",
+    "source_sha256": "cc07b0aeb5f2720a8a91156645461f40fd040b8f313c5e4ba44ee7e5aab236e8",
+    "status": "cached_unapproved"
+  },
+  "inherited_source_sha256": "df2b355ca3760848f30820dd77555c85ce498869108736aabfeeb894672c6640",
+  "matches_inherited_source": false,
+  "sheets": [
+    {
+      "id": 1,
+      "name": "VBA Buttons",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 13
+    },
+    {
+      "id": 2,
+      "name": "Print_Assumptions",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 5063
+    },
+    {
+      "id": 3,
+      "name": "Print_Summary",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2121
+    },
+    {
+      "id": 4,
+      "name": "Mode Summary",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 67
+    },
+    {
+      "id": 5,
+      "name": "CoverPage",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 5
+    },
+    {
+      "id": 6,
+      "name": "Welcome",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2
+    },
+    {
+      "id": 7,
+      "name": "Multi Country Set Up",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 353
+    },
+    {
+      "id": 8,
+      "name": "Multi Results",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 88
+    },
+    {
+      "id": 9,
+      "name": "Coefficents by Method_Setup",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 349
+    },
+    {
+      "id": 10,
+      "name": "Coefficents by Method_Results",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 46113
+    },
+    {
+      "id": 11,
+      "name": "Single Country Set Up",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2714
+    },
+    {
+      "id": 12,
+      "name": "Natl_baseline Set Up",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4
+    },
+    {
+      "id": 13,
+      "name": "Service Provision_Natl_a",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 3113
+    },
+    {
+      "id": 14,
+      "name": "Service provision_Natl_b",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 285
+    },
+    {
+      "id": 15,
+      "name": "Service Provision_Natl_final",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2064
+    },
+    {
+      "id": 16,
+      "name": "Service provision_enter",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2749
+    },
+    {
+      "id": 17,
+      "name": "Enter Service Provision",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 2084
+    },
+    {
+      "id": 18,
+      "name": "Optional Data",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 492
+    },
+    {
+      "id": 19,
+      "name": "Results_Impacts",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 766
+    },
+    {
+      "id": 20,
+      "name": "FP Users_natl",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 381
+    },
+    {
+      "id": 21,
+      "name": "FP Users_org",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 372
+    },
+    {
+      "id": 22,
+      "name": "Increase CPR",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 260
+    },
+    {
+      "id": 23,
+      "name": "CPR_natl",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 733
+    },
+    {
+      "id": 24,
+      "name": "Add_Users_org",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 223
+    },
+    {
+      "id": 25,
+      "name": "Add Users_natl",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 426
+    },
+    {
+      "id": 26,
+      "name": "Market Shares",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 466
+    },
+    {
+      "id": 27,
+      "name": "National Profile",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 583
+    },
+    {
+      "id": 28,
+      "name": "Set Goal",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1592
+    },
+    {
+      "id": 29,
+      "name": "Goal Results",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 3555
+    },
+    {
+      "id": 30,
+      "name": "Adding service data",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 56
+    },
+    {
+      "id": 31,
+      "name": "Master List",
+      "category": "national_reference",
+      "cell_count": 2159
+    },
+    {
+      "id": 32,
+      "name": "F Steril",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 33,
+      "name": "M Steril",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 34,
+      "name": "10yr IUD",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 35,
+      "name": "5yr IUD",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 36,
+      "name": "5&6yr IUS",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 37,
+      "name": "3yr IUS",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 38,
+      "name": "5yr Implant",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 39,
+      "name": "4yr Implant",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 40,
+      "name": "3yr Implant",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 522
+    },
+    {
+      "id": 41,
+      "name": "Condom_Free",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 42,
+      "name": "Condom_Paid",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 43,
+      "name": "Female Condom_Free",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 44,
+      "name": "Female Condom_Paid",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 45,
+      "name": "Pills",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 46,
+      "name": "Diaphragms",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 47,
+      "name": "Foam Tablets",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 48,
+      "name": "1-month injectables",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 49,
+      "name": "2-month injectables",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 50,
+      "name": "3-month injectables",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 51,
+      "name": "Vaginal Rings",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 52,
+      "name": "Contraceptive Patch",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 53,
+      "name": "SDM Clients",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 54,
+      "name": "LAM Clients",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 55,
+      "name": "EC",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 56,
+      "name": "Country specific method 1",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 57,
+      "name": "Country specific method 2",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 58,
+      "name": "PAC and SA_Total",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 505
+    },
+    {
+      "id": 59,
+      "name": "Medical_Clinic",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 505
+    },
+    {
+      "id": 60,
+      "name": "Medical_Outside Clinic",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 505
+    },
+    {
+      "id": 61,
+      "name": "Surgical",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 62,
+      "name": "Client Profile_Adopters",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 63,
+      "name": "Client Profile_Continuers",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 64,
+      "name": "Client Profile_Provider changer",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 504
+    },
+    {
+      "id": 65,
+      "name": "All Country Natl Data_1",
+      "category": "national_reference",
+      "cell_count": 66097
+    },
+    {
+      "id": 66,
+      "name": "All Country Natl Data_2",
+      "category": "national_reference",
+      "cell_count": 18398
+    },
+    {
+      "id": 67,
+      "name": "Country match for missing data",
+      "category": "national_reference",
+      "cell_count": 809
+    },
+    {
+      "id": 68,
+      "name": "Country Info_WHO",
+      "category": "national_reference",
+      "cell_count": 7627
+    },
+    {
+      "id": 69,
+      "name": "Model Map",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 365
+    },
+    {
+      "id": 70,
+      "name": "Discounted Service Provision",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1740
+    },
+    {
+      "id": 71,
+      "name": "px New",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 5861
+    },
+    {
+      "id": 72,
+      "name": "Impact by method_adj",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 604
+    },
+    {
+      "id": 73,
+      "name": "Total Impact Summary_adjusted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 56
+    },
+    {
+      "id": 74,
+      "name": "User Numbers_adjusted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 3415
+    },
+    {
+      "id": 75,
+      "name": "Total Impact Summary",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 960
+    },
+    {
+      "id": 76,
+      "name": "Total Impact Summary (FP Only)",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 928
+    },
+    {
+      "id": 77,
+      "name": "Total CYPs",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 993
+    },
+    {
+      "id": 78,
+      "name": "Total User Numbers",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4974
+    },
+    {
+      "id": 79,
+      "name": "Total Births Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1768
+    },
+    {
+      "id": 80,
+      "name": "Total Preg Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1797
+    },
+    {
+      "id": 81,
+      "name": "Total Abortions Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 82,
+      "name": "Total Unsafe Abortions Avert_FP",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 83,
+      "name": "Total Maternal Deaths Aver_FP",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1804
+    },
+    {
+      "id": 84,
+      "name": "Total PBI Infant Deaths Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 85,
+      "name": "Total DALYs Averted_FP",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 86,
+      "name": "Total PBI DALYs Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1987
+    },
+    {
+      "id": 87,
+      "name": "Total Maternal DALYs Averted FP",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 88,
+      "name": "TotalMaternal DALYs Averted YLL",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 89,
+      "name": "TotalMaternal DALYs Averted YLD",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 90,
+      "name": "Total Costs Averted_FP Only",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 91,
+      "name": "Market Shares Calcs",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 610
+    },
+    {
+      "id": 92,
+      "name": "Total Environmental impact",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 332
+    },
+    {
+      "id": 93,
+      "name": "National CPR and Users",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 979
+    },
+    {
+      "id": 94,
+      "name": "Safe Abortion and PAC Impact",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1751
+    },
+    {
+      "id": 95,
+      "name": "LAPM From Baseline CPR",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 10658
+    },
+    {
+      "id": 96,
+      "name": "LAPM Users",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 8771
+    },
+    {
+      "id": 97,
+      "name": "LAPM_Preg Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 14271
+    },
+    {
+      "id": 98,
+      "name": "LAPM_Maternal Deaths",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 7178
+    },
+    {
+      "id": 99,
+      "name": "Inc Impact Summary_adjusted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 52
+    },
+    {
+      "id": 100,
+      "name": "Inc Impact Summary",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 865
+    },
+    {
+      "id": 101,
+      "name": "Inc Impact Summary (FP Only)",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 864
+    },
+    {
+      "id": 102,
+      "name": "Inc LAPM Users",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 9385
+    },
+    {
+      "id": 103,
+      "name": "Inc LAPM_Preg Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 14261
+    },
+    {
+      "id": 104,
+      "name": "Inc LAPM_Maternal Deaths",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 7254
+    },
+    {
+      "id": 105,
+      "name": "Inc User Numbers",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 3925
+    },
+    {
+      "id": 106,
+      "name": "Inc Preg Averted",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1766
+    },
+    {
+      "id": 107,
+      "name": "Inc Maternal Deaths Avert",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1773
+    },
+    {
+      "id": 108,
+      "name": "Natl Cont Impact Summary",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 29
+    },
+    {
+      "id": 109,
+      "name": "Natl Cont Impact  (FP Only)",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 408
+    },
+    {
+      "id": 110,
+      "name": "CPR Calc_org",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4190
+    },
+    {
+      "id": 111,
+      "name": "FP2020_Add Users",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4207
+    },
+    {
+      "id": 112,
+      "name": "Natl Reduction",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1795
+    },
+    {
+      "id": 113,
+      "name": "CPR Goal",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4242
+    },
+    {
+      "id": 114,
+      "name": "Add User Goal",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4210
+    },
+    {
+      "id": 115,
+      "name": "FP Market Share Goal",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 4595
+    },
+    {
+      "id": 116,
+      "name": "PAC SA Goals",
+      "category": "unreviewed_workbook_content",
+      "cell_count": 1163
+    }
+  ],
+  "limitations": [
+    "Stored nonblank values only; formulas, formatting, macros and recalculation not extracted.",
+    "Five national reference sheets classified; other sheets unreviewed.",
+    "Archive is not automatically used for calculations."
+  ]
+}

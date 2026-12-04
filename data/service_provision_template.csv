@@ -1,0 +1,2 @@
+project_name,country,method_name,category,year,volume,wastage_rate,units_per_year,effectiveness,duration_years,median_age,continuation_curve,annual_survival,adopter_share,continuer_share,provider_changer_share
+Example project,Uganda,Condoms free,short_term,2024,98000,0,98,0.82,,,,,0.4,0.35,0.25
