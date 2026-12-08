@@ -1,10 +1,8 @@
-# RC10.16b private FY26 UAT deployment
-Use only a private repository and restricted UAT service. Back up existing databases. This package does not merge or overwrite production records.
+# RC10.17 Final UAT — private deployment
+This is the consolidated UAT release, not scientific or production certification. Keep the repository private; it contains Pathfinder FY26 data. Back up existing databases first.
 
-1. Extract and upload the contents to the root of your private GitHub repository, including private_seed/fy26.sqlite3.
-2. In existing Render UAT service settings, set build command `pip install -r requirements.txt` and start command `python start.py`. Set IMPACT_UAT_PASSWORD to a unique password of at least 12 characters. If a persistent disk is mounted at /var/data, set IMPACT_UAT_DB=/var/data/impact_fy26_uat.sqlite3. For a new Blueprint these settings are in render.yaml. A paid disk is required for durable data.
-3. Deploy latest commit. Check /api/health returns 5.0.0-rc10.16b. Open /v5, sign out of any previous organisation, and sign in with prefilled slug pathfinder-fy26-uat and email uat-admin@example.invalid, using the configured password. Select 2026.
-
-Existing IMPACT_V5_DB is used only to locate the default sibling UAT path. Existing UAT databases are preserved and passwords are not reset. If an existing UAT path contains another database, startup fails rather than overwriting it; choose a fresh UAT path. The legacy startup command uvicorn main:app does not seed data; use python start.py. Local launch scripts now use start.py too.
-
-Scientific estimates are unchanged; see docs/FY26_EXCEL_RECONCILIATION.md. Live Render and browser acceptance remain unverified.
+1. Extract the ZIP and upload its contents to the root of the existing private GitHub repository, including private_seed/fy26.sqlite3.
+2. Render: retain your working database path and password. Build: `pip install -r requirements.txt`. Start: `python start.py`. For a free service use `IMPACT_UAT_DB=/tmp/impact_fy26_uat.sqlite3` (changes may be lost on restart). Use `/var/data/impact_fy26_uat.sqlite3` only with a mounted persistent disk. The included Blueprint requests paid storage. Set `IMPACT_UAT_PASSWORD` (at least 12 characters) for first launch only.
+3. Deploy latest commit; `/api/health` should return `5.0.0-rc10.17-final-uat`. Open `/v5`. Sign in with organisation `pathfinder-fy26-uat`, email `uat-admin@example.invalid`, and your configured password. Existing UAT databases and passwords are preserved.
+4. Executive impact dashboard: select 2026, confirm PAC percentage, then Calculate scientific portfolio. Use 0 only for MSI benchmark reproduction, not as an assertion about actual service allocation. Results remain provisional and separate from approved reporting.
+5. See docs/FINAL_ACCEPTANCE.md for limitations and acceptance evidence. Do not use provisional outputs for official reporting without scientific review.

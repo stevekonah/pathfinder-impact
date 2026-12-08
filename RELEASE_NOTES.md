@@ -88,3 +88,42 @@ FY26 private UAT loader and country/method mapping regression; separate populate
 
 ## RC10.16b
 Corrected stale frontend version and isolated FY26 startup database. 79 tests passed; authenticated FY26 executive API returned 23 projects. Existing databases preserved.
+
+## RC10.17a
+Experimental combined PAC/SAC preview; see docs/RC10.17a_HANDOVER.md. Existing approved results unchanged.
+
+## RC10.17b experimental increment
+Adds an organisation-scoped, read-only FP maternal mortality preview using archived 2015/2020 MMR and national abortion ratio with saved pregnancy cohorts. Projection and outcome accounting are methodology-derived, not verified Excel formula parity. No changes to approved results, seed data, or existing calculation engine. Permanent survival, costing, SAC/PAC mortality, reference editing integration and browser acceptance remain outstanding.
+
+## RC10.17c
+Experimental SAC/PAC mortality and DALY preview using archived country coefficients. No cost or survival parity yet.
+
+## RC10.17d
+Organisation-scoped immutable research profile versions for SAC/PAC preview parameters. API only; not approved production references.
+
+## RC10.17e
+Guided SAC/PAC preview with reference selection, input review, accessible comparison bars and provenance. Browser interaction not tested.
+
+## RC10.17f
+Experimental permanent-method survival API using archived country life-table family, median age and annual female life expectancy. Linear interpolation is provisional; Excel lookup parity and integration with approved results pending.
+
+## RC10.17g
+Archive-backed 24-component healthcare costing preview, full care, 2011 USD to 2022 GBP. Workbook parity pending; no approved results changed.
+
+## RC10.17h
+Unified research preview from saved raw FP method inputs plus explicitly supplied combined services and PAC share. Eleven indicators, 23 FY26 projects independently recalculated using 0% PAC compatibility assumption. No approved records overwritten. Cost, mortality, survival and SDM parity pending. UI syntax checked, browser acceptance pending.
+
+## RC10.17i
+Country-scoped immutable research context versions: 17 optional validated overrides, source/year/author, audit and explicit selection in unified preview. Existing archive and saved scenarios remain default. JSON editor is preliminary; no approval workflow for these new versions, cost/life-table editing or approved portfolio integration. 106 tests passed; JS syntax checked. No live deployment or browser acceptance.
+
+## RC10.17jk
+Combined guided saved-scenario workflow and unified research results dashboard. Four steps, explicit PAC allocation, contextual version selection, eleven metrics, comparative charts and JSON provenance export. Approved records unchanged. Manual PAC/SAC entry; no new scenario creation in wizard. Browser interaction and scientific reconciliation pending.
+
+## RC10.17l (research increment)
+Delivery and maternal birth-related cost components now use all births, including stillbirths; newborn components retain live births. Cached MSI Single Country Set Up G133/D133/F133 and G152/D152/F152 confirm distinct bases. FY26 recalculation improves costs to GBP 127791688.58; residual -4.48%. Maternal mortality and DALYs unchanged; not scientific equivalence. Existing approved records unchanged. Validation uses prior benchmark and service mapping, 0% PAC assumption.
+
+## RC10.17m — FY26 portfolio integration
+Adds an explicitly provisional unified scientific portfolio section to the executive dashboard, respecting existing reporting selection filters and scope. Combined services are bundled from the prior FY26 validation input mapping (source row, project and country), not benchmark outputs. Requires explicit portfolio-wide PAC allocation. Only FY26 UAT is supported; approved annual and lifetime results are not overwritten. No scientific formula changes. 109 regression tests passed; JS syntax passed. Chromium acceptance blocked by environment administrator policy; live Render not tested. Scientific variances from RC10.17l remain. Not production certified.
+
+## RC10.17 Final UAT
+Consolidation and stale-result protection; see docs/FINAL_ACCEPTANCE.md.

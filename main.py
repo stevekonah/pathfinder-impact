@@ -18,7 +18,7 @@ from impact_v5.security import router as v5_router
 
 ROOT=os.path.dirname(os.path.abspath(__file__)); DB=os.path.join(ROOT,'data','impact_v4.sqlite3')
 os.makedirs(os.path.dirname(DB),exist_ok=True); os.makedirs(os.path.join(ROOT,'exports'),exist_ok=True)
-app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.0.0-rc10.16b',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
+app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.0.0-rc10.17-final-uat',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
 app.mount('/static',StaticFiles(directory=os.path.join(ROOT,'static')),name='static')
 app.include_router(v5_router)
 from impact_v5.performance import router as performance_router
@@ -43,6 +43,22 @@ from impact_v5.scenarios import router as scenario_router
 app.include_router(scenario_router)
 from impact_v5.geography import router as geography_router
 app.include_router(geography_router)
+from impact_v5.scientific_preview import router as scientific_preview_router
+app.include_router(scientific_preview_router)
+from impact_v5.mortality_preview import router as mortality_preview_router
+app.include_router(mortality_preview_router)
+from impact_v5.survival_preview import router as survival_preview_router
+app.include_router(survival_preview_router)
+from impact_v5.abortion_health import router as abortion_health_router
+app.include_router(abortion_health_router)
+from impact_v5.research_profiles import router as research_profiles_router
+app.include_router(research_profiles_router)
+from impact_v5.cost_engine import router as cost_router
+app.include_router(cost_router)
+from impact_v5.unified_engine import router as unified_router
+app.include_router(unified_router)
+from impact_v5.context_versions import router as context_versions_router
+app.include_router(context_versions_router)
 
 _tenant = ContextVar("tenant", default=None)
 
@@ -94,7 +110,7 @@ def v5_console():
     with open(os.path.join(ROOT,'static','v5_console.html'),encoding='utf-8') as f:return HTMLResponse(f.read(), headers={'Cache-Control':'no-store'})
 
 @app.get('/api/health')
-def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.16b','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
+def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.17-final-uat','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
 @app.get('/api/method-categories')
 def categories(): return {'categories':['short_term','lapm','permanent'],'definitions':{'short_term':'Annual service units divided by units required for one year of coverage.','lapm':'Cohort continuation curve with average start/end users per year.','permanent':'Survival-traced cohort with age-out at 50.'}}
 @app.post('/api/calculate')

@@ -190,3 +190,5 @@ Currency-separated financial dashboard; exact unit/programme cost ratios; no FX 
 
 ## RC10.8
 BF001 benchmark now reads the workbook converted cost coefficient Single Country Set Up!D172 (2022 GBP), rather than reconstructing it from incomplete inputs. All eleven cached output comparisons pass at existing tolerance. This is coefficient-based validation, not independent reconstruction; no engine equation changed.
+
+Current release: RC10.17 Final UAT. Start with START_HERE.md; acceptance limitations in docs/FINAL_ACCEPTANCE.md.
