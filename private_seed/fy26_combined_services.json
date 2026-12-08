@@ -1,0 +1,117 @@
+{
+  "2": {
+    "project": "BF-456 Dutch Gov't PSLV",
+    "country": "Burkina Faso",
+    "services": 2768
+  },
+  "3": {
+    "project": "CI-450 Hewlett PPFP 4/5",
+    "country": "C\u00f4te d\u2019Ivoire",
+    "services": 2998
+  },
+  "4": {
+    "project": "CI-515 Universal Access to Modern Contraception (AUCmCI)",
+    "country": "C\u00f4te d\u2019Ivoire",
+    "services": 53316
+  },
+  "5": {
+    "project": "CD-466 Multisectoral Nutrition and Health Project Kasa\u00ef",
+    "country": "DRC",
+    "services": 0
+  },
+  "6": {
+    "project": "CD-467 Multisectoral Nutrition and Health Project Kwilu",
+    "country": "DRC",
+    "services": 0
+  },
+  "7": {
+    "project": "ET-501 COF DMPA-SC",
+    "country": "Ethiopia",
+    "services": 0
+  },
+  "8": {
+    "project": "ET-502 GF AYFHS E2S project",
+    "country": "Ethiopia",
+    "services": 8610
+  },
+  "9": {
+    "project": "MZ-446 GAC Supporting FP Abortion Services",
+    "country": "Mozambique",
+    "services": 12428
+  },
+  "10": {
+    "project": "MC-494 FC2 Educ&Promot VIII",
+    "country": "Mozambique",
+    "services": 0
+  },
+  "11": {
+    "project": "MZ-497  MAIS ESCOLHAS Project",
+    "country": "Mozambique",
+    "services": 9412
+  },
+  "12": {
+    "project": "MZ-511 COF MEDICAL ABORTION COMBIPACK SCALE-UP project",
+    "country": "Mozambique",
+    "services": 345
+  },
+  "13": {
+    "project": "MZ-520 Futuros Com Escolha (FCE)",
+    "country": "Mozambique",
+    "services": 3827
+  },
+  "14": {
+    "project": "NE-509 Jagorantin Matassa project",
+    "country": "Niger",
+    "services": 0
+  },
+  "15": {
+    "project": "MC-494 FC2 Educ&Promot VIII",
+    "country": "Nigeria",
+    "services": 0
+  },
+  "16": {
+    "project": "TZ-411 Maamuzi Yako Kesho Yako 3",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "17": {
+    "project": "TZ-457 DFID SuFP",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "18": {
+    "project": "TZ-517 KAMACO project",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "19": {
+    "project": "TZ-518 HER Future Project",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "20": {
+    "project": "TZ-519 Maternal Health Strengthening Initiative",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "21": {
+    "project": "TZ-504 cPAC Bergstrom project",
+    "country": "Tanzania",
+    "services": 0
+  },
+  "22": {
+    "project": "UG-507 EMPOWER",
+    "country": "Uganda",
+    "services": 0
+  },
+  "23": {
+    "project": "BD-508 HIUD pre-scale up project",
+    "country": "Bangladesh",
+    "services": 0
+  },
+  "24": {
+    "project": "PK-484 BMGF HSS Project",
+    "country": "Pakistan",
+    "services": 0
+  }
+}

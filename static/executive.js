@@ -1,4 +1,5 @@
 async function loadExecutive(scoped=false){
+ if(!scoped){loadScientificPortfolio.seq=(loadScientificPortfolio.seq||0)+1;document.getElementById('portfolioScience')?.replaceChildren();}
  const prefix=scoped?"scopedExec":"exec"; const id=x=>prefix+x;
  const root=document.getElementById(id('Content')), status=document.getElementById(id('Status'));
  const seq=(loadExecutive[prefix]||0)+1;loadExecutive[prefix]=seq;root.textContent='';status.textContent='Loading approved results…';
@@ -22,4 +23,17 @@ async function loadExecutive(scoped=false){
  const finance=document.createElement('section');finance.innerHTML='<h3>Financial intelligence</h3><p id="'+id('FinanceNote')+'" class="help"></p><div id="'+id('FinanceTable')+'"></div><div id="'+id('FinanceTotals')+'"></div>';root.append(finance);
  try{const f=await req('/executive-finance?'+new URLSearchParams({year,country,programme,unit_id}));if(seq!==loadExecutive[prefix])return;document.getElementById(id('FinanceNote')).textContent=f.note;table(id('FinanceTable'),['Unit','Programme','Currency','Budget','Expenditure','Commitments','Utilisation (%)','Uncommitted','Cost per pregnancy averted','Cost per CYP'],f.rows.map(r=>[r.unit,r.programme,r.currency,fmt(r.budget),fmt(r.actual),fmt(r.commitments),fmt(r.utilisation_pct),fmt(r.uncommitted),fmt(r.cost_per_pregnancies_averted),fmt(r.cost_per_cyp)]));table(id('FinanceTotals'),['Currency','Budget','Expenditure','Commitments','Utilisation (%)'],f.currency_totals.map(r=>[r.currency,fmt(r.budget),fmt(r.actual),fmt(r.commitments),fmt(r.utilisation_pct)]));}catch(e){if(seq===loadExecutive[prefix])document.getElementById(id('FinanceNote')).textContent=e.message;}
  }catch(e){if(seq===loadExecutive[prefix])status.textContent=e.message;}
+}
+
+async function loadScientificPortfolio(){
+ const root=document.getElementById('portfolioScience'), raw=val('portfolioPac');root.textContent='';
+ const seq=(loadScientificPortfolio.seq||0)+1;loadScientificPortfolio.seq=seq;
+ if(raw.trim()===''||!Number.isFinite(Number(raw))||Number(raw)<0||Number(raw)>100){root.textContent='Enter and confirm a PAC percentage.';return;}
+ const params={year:val('execYear'),country:val('execCountry'),programme:val('execProgramme'),unit_id:val('execUnit'),scientific:'true',pac_share:Number(raw)/100};
+ root.textContent='Calculating…';
+ try{const d=await req('/executive?'+new URLSearchParams(params));if(seq!==loadScientificPortfolio.seq||root.textContent!=='Calculating…')return;
+ const fmt=v=>v==null?'Unavailable':Number(v).toLocaleString(undefined,{maximumFractionDigits:1});
+ root.innerHTML='<p>'+esc(d.note)+'</p><p>'+esc(d.computed_count+' / '+d.selected_count+' projects; PAC '+(d.pac_share*100)+'%')+'</p><div class="metrics">'+Object.entries(d.totals).map(([k,v])=>'<div class="metric"><b>'+esc(fmt(v))+'</b><span>'+esc(k.replaceAll('_',' '))+'</span></div>').join('')+'</div><p>'+esc(d.unavailable.length?'Unavailable: '+d.unavailable.join(', '):'')+'</p><div id="scientificProjectTable"></div>';
+ table('scientificProjectTable',['Country','Project','PAC/SAC services','Pregnancies averted','Maternal deaths averted','Costs saved (GBP)'],d.projects.map(r=>[r.country,r.name,fmt(r.services),fmt(r.results.pregnancies_averted),fmt(r.results.maternal_deaths_averted),fmt(r.results.healthcare_costs_saved)]));
+ }catch(e){if(seq===loadScientificPortfolio.seq&&root.textContent==='Calculating…')root.textContent=e.message;}
 }

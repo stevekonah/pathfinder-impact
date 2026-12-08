@@ -1,0 +1,422 @@
+{
+  "note": "Research preview; 0% PAC MSI default, not observed allocation. No approved records modified.",
+  "totals": {
+    "cyp": 4559546.015000001,
+    "pregnancies_averted": 2198309.2639323305,
+    "births_averted": 1127934.0402449928,
+    "abortions_averted": 765316.4057696189,
+    "unsafe_abortions_averted": 653559.1020850989,
+    "maternal_deaths_averted": 4033.591614808764,
+    "child_deaths_averted": 46893.74258320935,
+    "maternal_dalys_averted": 258998.08635153412,
+    "child_dalys_averted": 3964865.9354103496,
+    "total_dalys_averted": 4223864.021761885,
+    "healthcare_costs_saved": 126685146.84965232
+  },
+  "benchmark": {
+    "cyp": 4559546.015000001,
+    "pregnancies_averted": 2197342.424856508,
+    "births_averted": 1127574.9037799437,
+    "abortions_averted": 764824.3060893823,
+    "unsafe_abortions_averted": 653249.0822503803,
+    "maternal_deaths_averted": 3974.790833173116,
+    "child_deaths_averted": 46882.58102974645,
+    "maternal_dalys_averted": 255244.92953969224,
+    "child_dalys_averted": 3963922.226065062,
+    "total_dalys_averted": 4219167.155604755,
+    "healthcare_costs_saved": 133786996.6187241
+  },
+  "projects": [
+    {
+      "project": "BF-456 Dutch Gov't PSLV",
+      "services": 2768,
+      "results": {
+        "cyp": 54777.149999999994,
+        "pregnancies_averted": 26426.52222200938,
+        "births_averted": 12106.048570605331,
+        "abortions_averted": 10862.974569639502,
+        "unsafe_abortions_averted": 11554.52136361163,
+        "maternal_deaths_averted": 37.411187449124995,
+        "child_deaths_averted": 586.829614639032,
+        "maternal_dalys_averted": 2313.3553218501397,
+        "child_dalys_averted": 49616.443917730154,
+        "total_dalys_averted": 51929.799239580294,
+        "healthcare_costs_saved": 1294824.559053804
+      }
+    },
+    {
+      "project": "CI-450 Hewlett PPFP 4/5",
+      "services": 2998,
+      "results": {
+        "cyp": 92601.30833333332,
+        "pregnancies_averted": 43953.54703137677,
+        "births_averted": 21657.810286594504,
+        "abortions_averted": 16262.812401609406,
+        "unsafe_abortions_averted": 16326.746648812617,
+        "maternal_deaths_averted": 120.13969679088079,
+        "child_deaths_averted": 796.3225135934409,
+        "maternal_dalys_averted": 7331.24948204915,
+        "child_dalys_averted": 67329.06852432543,
+        "total_dalys_averted": 74660.31800637458,
+        "healthcare_costs_saved": 3072749.06256249
+      }
+    },
+    {
+      "project": "CI-515 Universal Access to Modern Contraception (AUCmCI)",
+      "services": 53316,
+      "results": {
+        "cyp": 774275.8416666667,
+        "pregnancies_averted": 370047.9820114715,
+        "births_averted": 182338.6173047738,
+        "abortions_averted": 136917.75334424447,
+        "unsafe_abortions_averted": 161254.7918614619,
+        "maternal_deaths_averted": 1067.9281537243419,
+        "child_deaths_averted": 6704.294854183128,
+        "maternal_dalys_averted": 64852.837968824664,
+        "child_dalys_averted": 566848.1299211835,
+        "total_dalys_averted": 631700.9678900081,
+        "healthcare_costs_saved": 26238871.552622512
+      }
+    },
+    {
+      "project": "CD-466 Multisectoral Nutrition and Health Project Kasa\u00ef",
+      "services": 0,
+      "results": {
+        "cyp": 303106.7416666666,
+        "pregnancies_averted": 144851.6494678696,
+        "births_averted": 82739.80654024438,
+        "abortions_averted": 39944.80645048218,
+        "unsafe_abortions_averted": 35195.026209107826,
+        "maternal_deaths_averted": 489.9938929839701,
+        "child_deaths_averted": 3940.073424347229,
+        "maternal_dalys_averted": 29222.624291313652,
+        "child_dalys_averted": 333133.2080285582,
+        "total_dalys_averted": 362355.8323198718,
+        "healthcare_costs_saved": 6000901.973279678
+      }
+    },
+    {
+      "project": "CD-467 Multisectoral Nutrition and Health Project Kwilu",
+      "services": 0,
+      "results": {
+        "cyp": 558448.5083333333,
+        "pregnancies_averted": 275022.67764928273,
+        "births_averted": 157093.98703070436,
+        "abortions_averted": 75841.23251997044,
+        "unsafe_abortions_averted": 66823.05920246059,
+        "maternal_deaths_averted": 928.4522378164876,
+        "child_deaths_averted": 7480.8229473363035,
+        "maternal_dalys_averted": 55371.73280449072,
+        "child_dalys_averted": 632503.5801972845,
+        "total_dalys_averted": 687875.3130017752,
+        "healthcare_costs_saved": 11393616.400400901
+      }
+    },
+    {
+      "project": "ET-501 COF DMPA-SC",
+      "services": 0,
+      "results": {
+        "cyp": 301028.4666666666,
+        "pregnancies_averted": 147317.94040617684,
+        "births_averted": 80873.9830862027,
+        "abortions_averted": 45855.2631906968,
+        "unsafe_abortions_averted": 21743.281857659087,
+        "maternal_deaths_averted": 111.77899299438667,
+        "child_deaths_averted": 2923.8246569515586,
+        "maternal_dalys_averted": 7135.165245832057,
+        "child_dalys_averted": 247209.37474525426,
+        "total_dalys_averted": 254344.53999108632,
+        "healthcare_costs_saved": 9319400.586311592
+      }
+    },
+    {
+      "project": "ET-502 GF AYFHS E2S project",
+      "services": 8610,
+      "results": {
+        "cyp": 124760.83333333333,
+        "pregnancies_averted": 61327.31791688741,
+        "births_averted": 33667.21295626104,
+        "abortions_averted": 19089.191011663755,
+        "unsafe_abortions_averted": 13134.180800382628,
+        "maternal_deaths_averted": 53.8834520741919,
+        "child_deaths_averted": 1217.1655656854696,
+        "maternal_dalys_averted": 3387.9832700352586,
+        "child_dalys_averted": 102911.34857870644,
+        "total_dalys_averted": 106299.3318487417,
+        "healthcare_costs_saved": 3939057.953894149
+      }
+    },
+    {
+      "project": "MZ-446 GAC Supporting FP Abortion Services",
+      "services": 12428,
+      "results": {
+        "cyp": 216374.82499999998,
+        "pregnancies_averted": 105117.96984747855,
+        "births_averted": 42158.52206099741,
+        "abortions_averted": 50240.64858179576,
+        "unsafe_abortions_averted": 47680.567717319995,
+        "maternal_deaths_averted": 25.519418988935218,
+        "child_deaths_averted": 1992.90154398214,
+        "maternal_dalys_averted": 1623.0508179292551,
+        "child_dalys_averted": 168499.82554368995,
+        "total_dalys_averted": 170122.87636161922,
+        "healthcare_costs_saved": 6353599.223640891
+      }
+    },
+    {
+      "project": "MC-494 FC2 Educ&Promot VIII",
+      "services": 0,
+      "results": {
+        "cyp": 956.525,
+        "pregnancies_averted": 300.179081632653,
+        "births_averted": 120.3895628275749,
+        "abortions_averted": 143.469206775915,
+        "unsafe_abortions_averted": 109.15654611732464,
+        "maternal_deaths_averted": 0.02134123411711985,
+        "child_deaths_averted": 5.691009407096198,
+        "maternal_dalys_averted": 1.4380437697445476,
+        "child_dalys_averted": 481.17484536998353,
+        "total_dalys_averted": 482.61288913972805,
+        "healthcare_costs_saved": 17742.6729730391
+      }
+    },
+    {
+      "project": "MZ-497  MAIS ESCOLHAS Project",
+      "services": 9412,
+      "results": {
+        "cyp": 103468.00000000001,
+        "pregnancies_averted": 47687.051125443526,
+        "births_averted": 19125.327475530063,
+        "abortions_averted": 22791.806015391805,
+        "unsafe_abortions_averted": 24501.816908787834,
+        "maternal_deaths_averted": 17.056989746315278,
+        "child_deaths_averted": 904.0851716765842,
+        "maternal_dalys_averted": 1076.2504431442376,
+        "child_dalys_averted": 76440.40126525519,
+        "total_dalys_averted": 77516.65170839943,
+        "healthcare_costs_saved": 2924961.31274279
+      }
+    },
+    {
+      "project": "MZ-511 COF MEDICAL ABORTION COMBIPACK SCALE-UP project",
+      "services": 345,
+      "results": {
+        "cyp": 22392.058333333334,
+        "pregnancies_averted": 10888.08241732759,
+        "births_averted": 4366.764916206892,
+        "abortions_averted": 5203.908744168979,
+        "unsafe_abortions_averted": 4221.809870181769,
+        "maternal_deaths_averted": 1.2750449623014677,
+        "child_deaths_averted": 206.42404235908515,
+        "maternal_dalys_averted": 83.23704931534013,
+        "child_dalys_averted": 17453.15278146065,
+        "total_dalys_averted": 17536.38983077599,
+        "healthcare_costs_saved": 647458.8189428115
+      }
+    },
+    {
+      "project": "MZ-520 Futuros Com Escolha (FCE)",
+      "services": 3827,
+      "results": {
+        "cyp": 136303.09166666667,
+        "pregnancies_averted": 63917.267799384164,
+        "births_averted": 25634.60413579946,
+        "abortions_averted": 30548.963174200962,
+        "unsafe_abortions_averted": 26154.472404750562,
+        "maternal_deaths_averted": 10.101187441135203,
+        "child_deaths_averted": 1211.789210439818,
+        "maternal_dalys_averted": 650.9260388038733,
+        "child_dalys_averted": 102456.7777426866,
+        "total_dalys_averted": 103107.70378149046,
+        "healthcare_costs_saved": 3821187.9229107643
+      }
+    },
+    {
+      "project": "NE-509 Jagorantin Matassa project",
+      "services": 0,
+      "results": {
+        "cyp": 24101.983333333337,
+        "pregnancies_averted": 11194.360313479976,
+        "births_averted": 5999.479716640977,
+        "abortions_averted": 3589.4734280043886,
+        "unsafe_abortions_averted": 3042.6766036502013,
+        "maternal_deaths_averted": 24.99066485788009,
+        "child_deaths_averted": 346.66925020187693,
+        "maternal_dalys_averted": 1510.8723837747352,
+        "child_dalys_averted": 29310.885104568693,
+        "total_dalys_averted": 30821.757488343428,
+        "healthcare_costs_saved": 577213.0299345296
+      }
+    },
+    {
+      "project": "MC-494 FC2 Educ&Promot VIII",
+      "services": 0,
+      "results": {
+        "cyp": 15.0,
+        "pregnancies_averted": 4.224489795918369,
+        "births_averted": 1.6687946908410165,
+        "abortions_averted": 2.0381150734828632,
+        "unsafe_abortions_averted": 1.7276419993115308,
+        "maternal_deaths_averted": 0.021631506659797222,
+        "child_deaths_averted": 0.09352546807539924,
+        "maternal_dalys_averted": 1.3824489060529053,
+        "child_dalys_averted": 7.907578325775006,
+        "total_dalys_averted": 9.290027231827912,
+        "healthcare_costs_saved": 187.9248580792052
+      }
+    },
+    {
+      "project": "TZ-411 Maamuzi Yako Kesho Yako 3",
+      "services": 0,
+      "results": {
+        "cyp": 31271.975,
+        "pregnancies_averted": 14460.240849544953,
+        "births_averted": 7312.293725371567,
+        "abortions_averted": 5167.230449951327,
+        "unsafe_abortions_averted": 3931.415260348705,
+        "maternal_deaths_averted": 11.36333490043118,
+        "child_deaths_averted": 259.24594476730067,
+        "maternal_dalys_averted": 721.853575227985,
+        "child_dalys_averted": 21919.24463007527,
+        "total_dalys_averted": 22641.098205303257,
+        "healthcare_costs_saved": 1099009.3310176881
+      }
+    },
+    {
+      "project": "TZ-457 DFID SuFP",
+      "services": 0,
+      "results": {
+        "cyp": 139721.01666666663,
+        "pregnancies_averted": 69943.30050585681,
+        "births_averted": 35369.11748166694,
+        "abortions_averted": 24993.577624630823,
+        "unsafe_abortions_averted": 19016.0151431042,
+        "maternal_deaths_averted": 57.900657971423364,
+        "child_deaths_averted": 1253.956777653166,
+        "maternal_dalys_averted": 3678.1277090705785,
+        "child_dalys_averted": 106022.04555057519,
+        "total_dalys_averted": 109700.17325964577,
+        "healthcare_costs_saved": 5315840.9114969745
+      }
+    },
+    {
+      "project": "TZ-517 KAMACO project",
+      "services": 0,
+      "results": {
+        "cyp": 19920.85,
+        "pregnancies_averted": 9821.31647234493,
+        "births_averted": 4966.469892365329,
+        "abortions_averted": 3509.554651443187,
+        "unsafe_abortions_averted": 2670.195735868814,
+        "maternal_deaths_averted": 8.01088519042632,
+        "child_deaths_averted": 176.07842733904656,
+        "maternal_dalys_averted": 508.88987837811004,
+        "child_dalys_averted": 14887.431031516386,
+        "total_dalys_averted": 15396.320909894495,
+        "healthcare_costs_saved": 746441.1248948504
+      }
+    },
+    {
+      "project": "TZ-518 HER Future Project",
+      "services": 0,
+      "results": {
+        "cyp": 29689.05833333333,
+        "pregnancies_averted": 14730.198452005701,
+        "births_averted": 7448.806616348221,
+        "abortions_averted": 5263.697248682064,
+        "unsafe_abortions_averted": 4004.8106794848077,
+        "maternal_deaths_averted": 12.340184880166515,
+        "child_deaths_averted": 264.08579594441676,
+        "maternal_dalys_averted": 783.9077746784104,
+        "child_dalys_averted": 22328.454047100437,
+        "total_dalys_averted": 23112.361821778846,
+        "healthcare_costs_saved": 1119526.6880361822
+      }
+    },
+    {
+      "project": "TZ-519 Maternal Health Strengthening Initiative",
+      "services": 0,
+      "results": {
+        "cyp": 2632.2999999999997,
+        "pregnancies_averted": 1325.986903539759,
+        "births_averted": 670.5286457924922,
+        "abortions_averted": 473.828892305271,
+        "unsafe_abortions_averted": 360.50610787459897,
+        "maternal_deaths_averted": 1.0862509034564143,
+        "child_deaths_averted": 23.772545086484506,
+        "maternal_dalys_averted": 69.00387123368935,
+        "child_dalys_averted": 2009.968687062265,
+        "total_dalys_averted": 2078.9725582959545,
+        "healthcare_costs_saved": 100777.84975782786
+      }
+    },
+    {
+      "project": "TZ-504 cPAC Bergstrom project",
+      "services": 0,
+      "results": {
+        "cyp": 470.46666666666664,
+        "pregnancies_averted": 189.99615384615385,
+        "births_averted": 96.07776924806073,
+        "abortions_averted": 67.89333052902627,
+        "unsafe_abortions_averted": 51.65569414854079,
+        "maternal_deaths_averted": 0.19888465501632982,
+        "child_deaths_averted": 3.406287137157164,
+        "maternal_dalys_averted": 12.634107904016322,
+        "child_dalys_averted": 288.00157744663824,
+        "total_dalys_averted": 300.63568535065457,
+        "healthcare_costs_saved": 14440.115355406839
+      }
+    },
+    {
+      "project": "UG-507 EMPOWER",
+      "services": 0,
+      "results": {
+        "cyp": 1360859.0,
+        "pregnancies_averted": 667562.813135575,
+        "births_averted": 372774.85887677805,
+        "abortions_averted": 199822.02823007831,
+        "unsafe_abortions_averted": 152031.80480269846,
+        "maternal_deaths_averted": 999.1976682089808,
+        "child_deaths_averted": 15795.745835114927,
+        "maternal_dalys_averted": 75249.06662992487,
+        "child_dalys_averted": 1335530.310358967,
+        "total_dalys_averted": 1410779.3769888917,
+        "healthcare_costs_saved": 38021600.52630418
+      }
+    },
+    {
+      "project": "BD-508 HIUD pre-scale up project",
+      "services": 0,
+      "results": {
+        "cyp": 902.4,
+        "pregnancies_averted": 318.76631375175793,
+        "births_averted": 92.53534583976851,
+        "abortions_averted": 192.45452318507174,
+        "unsafe_abortions_averted": 141.4850597192605,
+        "maternal_deaths_averted": 0.023825604776467828,
+        "child_deaths_averted": 1.2173973291805191,
+        "maternal_dalys_averted": 1.5159685366118123,
+        "child_dalys_averted": 102.93094418221288,
+        "total_dalys_averted": 104.44691271882469,
+        "healthcare_costs_saved": 12108.362164970502
+      }
+    },
+    {
+      "project": "PK-484 BMGF HSS Project",
+      "services": 0,
+      "results": {
+        "cyp": 261468.615,
+        "pregnancies_averted": 111899.87336624846,
+        "births_averted": 31319.129453503178,
+        "abortions_averted": 68531.80006509602,
+        "unsafe_abortions_averted": 39607.37796554805,
+        "maternal_deaths_averted": 54.89602992335921,
+        "child_deaths_averted": 799.2462425668336,
+        "maternal_dalys_averted": 3410.9812265409737,
+        "child_dalys_averted": 67576.26980902578,
+        "total_dalys_averted": 70987.25103556675,
+        "healthcare_costs_saved": 4653628.946496196
+      }
+    }
+  ]
+}

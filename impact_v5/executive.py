@@ -10,7 +10,7 @@ def total(rows,key):
     vals=[r.get(key) for r in rows]
     return sum(vals) if vals and all(isinstance(v,(int,float)) and math.isfinite(v) for v in vals) else None
 @router.get('/executive')
-def executive(year:int=Query(ge=1900,le=2200),country:str='',programme:str='',unit_id:str='',user=Depends(current_user)):
+def executive(year:int=Query(ge=1900,le=2200),country:str='',programme:str='',unit_id:str='',user=Depends(current_user),scientific:bool=False,pac_share:float|None=Query(default=None,ge=0,le=1)):
     org=user['org_id']
     with connect() as c:
         ensure(c); ensure_reviews(c)
@@ -47,6 +47,27 @@ def executive(year:int=Query(ge=1900,le=2200),country:str='',programme:str='',un
     selected_ids=[r['unit_id'] for r in rows]
     if len(set(selected_ids))!=len(selected_ids) or any((descendants(i)-{i}) & set(selected_ids) for i in selected_ids) or len({r['scenario_id'] for r in rows})!=len(rows):
         raise HTTPException(409,'Overlapping or duplicate reporting selections; resolve before aggregation.')
+    if scientific:
+        from .unified_engine import calculate
+        from pathlib import Path
+        if pac_share is None or not math.isfinite(pac_share):
+            raise HTTPException(422,'Explicit PAC allocation required.')
+        if org != 'fy26-uat' or year != 2026:
+            raise HTTPException(422,'Scientific portfolio currently supports the private FY26 dataset only.')
+        source=json.loads((Path(__file__).resolve().parents[1]/'private_seed/fy26_combined_services.json').read_text())
+        computed=[]; unavailable=[]
+        for r in rows:
+            p=json.loads(r['payload']); item=source.get(str(p.get('fy26_source',{}).get('row')))
+            if not item or item['project']!=p.get('project_name') or item['country']!=p.get('country'):
+                unavailable.append(r['name']); continue
+            try:
+                result=calculate(p,year,item['services'],pac_share)['results']
+                if not all(isinstance(v,(int,float)) and math.isfinite(v) for v in result.values()): raise ValueError('Nonfinite result')
+            except (ValueError,KeyError,TypeError):
+                unavailable.append(r['name']); continue
+            computed.append({'name':r['name'],'country':r['country'],'programme':r['programme'],'services':item['services'],'results':result})
+        keys=('cyp','pregnancies_averted','births_averted','abortions_averted','unsafe_abortions_averted','maternal_deaths_averted','child_deaths_averted','maternal_dalys_averted','child_dalys_averted','total_dalys_averted','healthcare_costs_saved')
+        return {'year':year,'selected_count':len(rows),'computed_count':len(computed),'unavailable':unavailable,'pac_share':pac_share,'totals':{k:total([r['results'] for r in computed],k) if not unavailable else None for k in keys},'projects':computed,'note':'Provisional service-lifespan estimates on approved selection inputs; not approved outputs. PAC share is a modelling assumption; costs in 2022 GBP. Legacy annual reporting unchanged.'}
     annual=[]; lifetime=[]; methods={}; portfolio=[]; method_complete=True
     for r in rows:
         result=json.loads(r['results']); a=result.get('annual',{}).get(str(year),{}).copy(); l=result.get('lifetime_by_provision_year',{}).get(str(year),{}).copy()
