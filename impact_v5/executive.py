@@ -55,7 +55,7 @@ def executive(year:int=Query(ge=1900,le=2200),country:str='',programme:str='',un
         if not inputs or any(m.get('cyp_factor') is None and float(m.get('services',{}).get(str(year),0) or 0)>0 for m in inputs):
             for k in ('cyp','incremental_cyp'): a.pop(k,None); l.pop(k,None)
         annual.append(a); lifetime.append(l)
-        portfolio.append({k:r[k] for k in ('unit_id','programme','country','name')} | {'pregnancies_averted':a.get('pregnancies_averted'),'cyp':a.get('cyp')})
+        portfolio.append({k:r[k] for k in ('unit_id','programme','country','name')} | {'pregnancies_averted':a.get('pregnancies_averted'),'cyp':a.get('cyp'),'maternal_deaths_averted':a.get('maternal_deaths_averted'),'total_dalys_averted':a.get('total_dalys_averted')})
         if not result.get('methods'): method_complete=False
         for m in result.get('methods',[]):
             cohort=m.get('cohorts',{}).get(str(year))

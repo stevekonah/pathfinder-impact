@@ -16,6 +16,7 @@ def connect():
     os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
     c=sqlite3.connect(DB_PATH); c.row_factory=sqlite3.Row
     c.execute("PRAGMA foreign_keys=ON")
+    c.execute("PRAGMA busy_timeout=5000")
     return c
 
 def init_db():
@@ -41,6 +42,7 @@ def init_db():
 
 def now(): return datetime.now(timezone.utc).isoformat()
 def pw_hash(password:str)->str:
+    if len(password)>1024: raise HTTPException(400,"Password too long.")
     if len(password)<12: raise HTTPException(400,"Password must be at least 12 characters.")
     salt=secrets.token_bytes(16)
     digest=hashlib.pbkdf2_hmac("sha256",password.encode(),salt,310000)
@@ -62,7 +64,7 @@ class Bootstrap(BaseModel):
 class Login(BaseModel):
     organisation_slug:str
     email:str
-    password:str
+    password:str=Field(max_length=1024)
 class V5CalculateIn(BaseModel):
     project_name:str=Field(default="Untitled project",max_length=180)
     country:str=Field(default="",max_length=120)
@@ -159,6 +161,7 @@ def login(data:Login):
     row=c.execute("SELECT u.* FROM users u JOIN organisations o ON o.id=u.org_id WHERE o.slug=? AND lower(u.email)=? AND u.active=1 AND o.active=1",(data.organisation_slug,data.email.lower())).fetchone()
     if not row or not pw_verify(data.password,row["password_hash"]):
         c.close(); raise HTTPException(401,"Invalid organisation, email or password.")
+    c.execute("DELETE FROM sessions WHERE expires_at<=?",(now(),))
     token=secrets.token_urlsafe(40); exp=(datetime.now(timezone.utc)+timedelta(hours=8)).isoformat()
     c.execute("INSERT INTO sessions VALUES(?,?,?,?)",(hashlib.sha256(token.encode()).hexdigest(),row["id"],exp,now()))
     c.commit(); c.close()

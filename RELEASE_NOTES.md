@@ -1,3 +1,12 @@
+
+## RC10.11
+Adds authenticated stateless POST /api/v5/scenario-sensitivity for fixed-assumption service-volume multipliers (0–10), baseline differences, separate annual and lifetime totals, and multi-year input. No scenario UI, parameter sensitivity beyond volume, or saved scenario integration. Existing scoped-role restrictions retained. API-level tests only; no browser acceptance.
+
+## RC10.10
+Adds hand-calculated synthetic downstream validation, safe abortion output, impossible pregnancy outcome rejection and nonnegative DALY assumptions. Validates arithmetic conditional on supplied maternal risk, not independent derivation of maternal mortality or child DALY coefficients. BF001 cached report not rerun; scientific certification remains open.
+
+## RC10.9
+Scientific guardrail increment: validates permanent survival coverage, age range and all survival probabilities; tests age-out and provisional SDM continuation arithmetic. No independent male/female life-table reconstruction or SDM methodological parity; existing coefficient-based BF001 report retained, not rerun. Partial scientific reconciliation only.
 # Pathfinder IMPACT V5.0 RC1
 
 This package contains the existing IMPACT calculation application and original workbook reference library, plus the first integrated V5 organisation-management console and tenant-scoped calculation/portfolio API.
@@ -61,3 +70,18 @@ Currency-separated financial dashboard; exact unit/programme cost ratios; no FX 
 
 ## RC10.8
 BF001 benchmark now reads the workbook converted cost coefficient Single Country Set Up!D172 (2022 GBP), rather than reconstructing it from incomplete inputs. All eleven cached output comparisons pass at existing tolerance. This is coefficient-based validation, not independent reconstruction; no engine equation changed.
+
+## RC10.12
+Spatial portfolio increment; see docs/V5.0_RC10.12_HANDOVER.md.
+
+## RC10.13
+Enterprise UX and sensitivity comparison increment; see docs/V5.0_RC10.13_HANDOVER.md.
+
+## RC10.14
+Security headers, API no-store, password length limits, expired session cleanup and logout regression. External penetration testing and distributed login throttling remain outstanding.
+
+## RC10.15
+Offline SQLite backup and verified restore for main and tenant profile databases; persistent disk deployment guidance.
+
+## RC10.16
+FY26 private UAT loader and country/method mapping regression; separate populated database and executed UAT report. Provisional estimates, not production certification.

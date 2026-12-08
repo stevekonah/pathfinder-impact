@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: pathfinder-impact-uat
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python start.py
+    disk:
+      name: impact-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: IMPACT_V5_DB
+        value: /var/data/impact_v5.sqlite3
+      - key: IMPACT_UAT_PASSWORD
+        sync: false
+      - key: IMPACT_V5_BOOTSTRAP_KEY
+        generateValue: true

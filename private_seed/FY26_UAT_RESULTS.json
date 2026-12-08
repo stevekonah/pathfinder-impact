@@ -1,0 +1,791 @@
+{
+  "projects": 23,
+  "countries": 11,
+  "regions": 2,
+  "annual": {
+    "users": 1982994.5237224833,
+    "pregnancies_averted": 876503.5498050629,
+    "incremental_pregnancies_averted": 876503.5498050629,
+    "births_averted": 440343.26168773364,
+    "maternal_deaths_averted": 1863.1413664421377,
+    "total_dalys_averted": 1655450.9458042702,
+    "cyp": 4559546.015,
+    "incremental_cyp": 4559546.015,
+    "abortions_averted": null,
+    "unsafe_abortions_averted": null,
+    "child_deaths_averted": null
+  },
+  "lifetime": {
+    "users": null,
+    "pregnancies_averted": 2198754.195008775,
+    "incremental_pregnancies_averted": null,
+    "births_averted": 1128130.1689099579,
+    "maternal_deaths_averted": null,
+    "total_dalys_averted": null,
+    "cyp": 4559546.015,
+    "incremental_cyp": null,
+    "abortions_averted": 765508.2964368451,
+    "unsafe_abortions_averted": 579730.3061681455,
+    "child_deaths_averted": 46900.90197856446
+  },
+  "api_checks": [
+    {
+      "endpoint": "me",
+      "status": 200
+    },
+    {
+      "endpoint": "units",
+      "status": 200
+    },
+    {
+      "endpoint": "projects",
+      "status": 200
+    },
+    {
+      "endpoint": "dashboard?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "portfolio?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "portfolio/export?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "executive?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "executive-trends?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "executive-targets?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "executive-finance?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "spatial-portfolio?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "spatial-portfolio/export?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "performance?year=2026",
+      "status": 200
+    },
+    {
+      "endpoint": "audit",
+      "status": 200
+    }
+  ],
+  "backup_restore": "passed",
+  "notes": [
+    "FY26 July 2025\u2013June 2026 represented as one 2026 model period; no monthly split or prior cohorts available.",
+    "MMR held at latest workbook 2020 value for annual estimation; no lifetime maternal risk projection.",
+    "Permanent methods: illustrative no-mortality survival assumption until age 50, not validated; SDM provisional cohort pathway.",
+    "Blank service cells interpreted as zero for UAT only; zero wastage and all adopters assumed; incremental metrics are not verified.",
+    "IUS 5-year mapped to workbook 5/6-year IUS; source data fractional pill cycles retained.",
+    "No targets, finance, coordinates or historical data invented."
+  ],
+  "source": "Pathfinder FP data FY26.xlsx",
+  "project_results": [
+    {
+      "country": "Burkina Faso",
+      "project": "BF-456 Dutch Gov't PSLV",
+      "annual": {
+        "users": 21110.62592366883,
+        "pregnancies_averted": 9435.39165854241,
+        "incremental_pregnancies_averted": 9435.39165854241,
+        "cyp": 54777.149999999994,
+        "incremental_cyp": 54777.149999999994,
+        "births_averted": 4322.373891705888,
+        "incremental_births_averted": 4322.373891705888,
+        "maternal_deaths_averted": 13.905525611612816,
+        "incremental_maternal_deaths_averted": 13.905525611612816,
+        "maternal_yll": 800.6487243113083,
+        "maternal_yld": 63.130083758503694,
+        "pbi_deaths_averted": 209.52311486296543,
+        "pbi_dalys_averted": 17715.179361663726,
+        "total_dalys_averted": 18578.958169733538
+      },
+      "lifetime": {
+        "pregnancies_averted": 26426.661985399456,
+        "cyp": 54777.149999999994,
+        "abortions_averted": 10863.032021245863,
+        "unsafe_abortions_averted": 9208.229017068887,
+        "safe_abortions_averted": 1654.8030041769762,
+        "births_averted": 12106.11259652499,
+        "child_deaths_averted": 586.8327182368361,
+        "child_dalys_averted": 49616.70632692449
+      }
+    },
+    {
+      "country": "C\u00f4te d\u2019Ivoire",
+      "project": "CI-450 Hewlett PPFP 4/5",
+      "annual": {
+        "users": 45914.43570063578,
+        "pregnancies_averted": 20084.86533879899,
+        "incremental_pregnancies_averted": 20084.86533879899,
+        "cyp": 92601.30833333332,
+        "incremental_cyp": 92601.30833333332,
+        "births_averted": 9896.680302706407,
+        "incremental_births_averted": 9896.680302706407,
+        "maternal_deaths_averted": 56.66475399429291,
+        "incremental_maternal_deaths_averted": 56.66475399429291,
+        "maternal_yll": 3218.359260722916,
+        "maternal_yld": 256.18215666835084,
+        "pbi_deaths_averted": 363.8848632707767,
+        "pbi_dalys_averted": 30766.465189544168,
+        "total_dalys_averted": 34241.006606935436
+      },
+      "lifetime": {
+        "pregnancies_averted": 43953.54703137678,
+        "cyp": 92601.30833333332,
+        "abortions_averted": 16262.812401609408,
+        "unsafe_abortions_averted": 13785.442292977128,
+        "safe_abortions_averted": 2477.37010863228,
+        "births_averted": 21657.810286594507,
+        "child_deaths_averted": 796.322513593441,
+        "child_dalys_averted": 67329.06852432544
+      }
+    },
+    {
+      "country": "C\u00f4te d\u2019Ivoire",
+      "project": "CI-515 Universal Access to Modern Contraception (AUCmCI)",
+      "annual": {
+        "users": 373640.36763288017,
+        "pregnancies_averted": 164021.0213541556,
+        "incremental_pregnancies_averted": 164021.0213541556,
+        "cyp": 774275.8416666667,
+        "incremental_cyp": 774275.8416666667,
+        "births_averted": 80820.23871624943,
+        "incremental_births_averted": 80820.23871624943,
+        "maternal_deaths_averted": 462.74698227484623,
+        "incremental_maternal_deaths_averted": 462.74698227484623,
+        "maternal_yll": 26282.405389527157,
+        "maternal_yld": 2092.0856715072114,
+        "pbi_deaths_averted": 2971.6289316460507,
+        "pbi_dalys_averted": 251251.2261706736,
+        "total_dalys_averted": 279625.71723170794
+      },
+      "lifetime": {
+        "pregnancies_averted": 370047.9820114716,
+        "cyp": 774275.8416666667,
+        "abortions_averted": 136917.7533442445,
+        "unsafe_abortions_averted": 116060.60138923879,
+        "safe_abortions_averted": 20857.151955005713,
+        "births_averted": 182338.61730477383,
+        "child_deaths_averted": 6704.294854183129,
+        "child_dalys_averted": 566848.1299211836
+      }
+    },
+    {
+      "country": "DRC",
+      "project": "CD-466 Multisectoral Nutrition and Health Project Kasa\u00ef",
+      "annual": {
+        "users": 139151.92559072803,
+        "pregnancies_averted": 60831.526133208856,
+        "incremental_pregnancies_averted": 60831.526133208856,
+        "cyp": 303106.7416666666,
+        "incremental_cyp": 303106.7416666666,
+        "births_averted": 34747.196337077,
+        "incremental_births_averted": 34747.196337077,
+        "maternal_deaths_averted": 212.67173404811132,
+        "incremental_maternal_deaths_averted": 212.67173404811132,
+        "maternal_yll": 11930.418799851754,
+        "maternal_yld": 753.058015793885,
+        "pbi_deaths_averted": 1654.6631009065943,
+        "pbi_dalys_averted": 139901.76518165253,
+        "total_dalys_averted": 152585.24199729817
+      },
+      "lifetime": {
+        "pregnancies_averted": 144851.6494678696,
+        "cyp": 303106.7416666666,
+        "abortions_averted": 39944.80645048218,
+        "unsafe_abortions_averted": 35195.026209107826,
+        "safe_abortions_averted": 4749.780241374356,
+        "births_averted": 82739.80654024438,
+        "child_deaths_averted": 3940.073424347229,
+        "child_dalys_averted": 333133.2080285582
+      }
+    },
+    {
+      "country": "DRC",
+      "project": "CD-467 Multisectoral Nutrition and Health Project Kwilu",
+      "annual": {
+        "users": 224395.53729218233,
+        "pregnancies_averted": 101588.82936618093,
+        "incremental_pregnancies_averted": 101588.82936618093,
+        "cyp": 558448.5083333333,
+        "incremental_cyp": 558448.5083333333,
+        "births_averted": 58027.92111298785,
+        "incremental_births_averted": 58027.92111298785,
+        "maternal_deaths_averted": 355.16242768449723,
+        "incremental_maternal_deaths_averted": 355.16242768449723,
+        "maternal_yll": 19923.83483970443,
+        "maternal_yld": 1257.6091236276911,
+        "pbi_deaths_averted": 2763.2922943346975,
+        "pbi_dalys_averted": 233636.36348599868,
+        "total_dalys_averted": 254817.8074493308
+      },
+      "lifetime": {
+        "pregnancies_averted": 275022.67764928273,
+        "cyp": 558448.5083333333,
+        "abortions_averted": 75841.23251997044,
+        "unsafe_abortions_averted": 66823.05920246059,
+        "safe_abortions_averted": 9018.173317509849,
+        "births_averted": 157093.98703070436,
+        "child_deaths_averted": 7480.8229473363035,
+        "child_dalys_averted": 632503.5801972845
+      }
+    },
+    {
+      "country": "Ethiopia",
+      "project": "ET-501 COF DMPA-SC",
+      "annual": {
+        "users": 118324.51409520161,
+        "pregnancies_averted": 54619.33094942986,
+        "incremental_pregnancies_averted": 54619.33094942986,
+        "cyp": 301028.4666666666,
+        "incremental_cyp": 301028.4666666666,
+        "births_averted": 29984.690494618724,
+        "incremental_births_averted": 29984.690494618724,
+        "maternal_deaths_averted": 88.3786855432162,
+        "incremental_maternal_deaths_averted": 88.3786855432162,
+        "maternal_yll": 4997.1880357272075,
+        "maternal_yld": 644.2702442909687,
+        "pbi_deaths_averted": 1084.031898191298,
+        "pbi_dalys_averted": 91654.89699207425,
+        "total_dalys_averted": 97296.35527209243
+      },
+      "lifetime": {
+        "pregnancies_averted": 147323.28079130198,
+        "cyp": 301028.4666666666,
+        "abortions_averted": 45856.925478160076,
+        "unsafe_abortions_averted": 21744.070067830122,
+        "safe_abortions_averted": 24112.855410329954,
+        "births_averted": 80876.91482835912,
+        "child_deaths_averted": 2923.9306477742884,
+        "child_dalys_averted": 247218.3362693161
+      }
+    },
+    {
+      "country": "Ethiopia",
+      "project": "ET-502 GF AYFHS E2S project",
+      "annual": {
+        "users": 46997.78886719585,
+        "pregnancies_averted": 22048.961864589608,
+        "incremental_pregnancies_averted": 22048.961864589608,
+        "cyp": 124760.83333333333,
+        "incremental_cyp": 124760.83333333333,
+        "births_averted": 12104.346313752712,
+        "incremental_births_averted": 12104.346313752712,
+        "maternal_deaths_averted": 35.67708050084184,
+        "incremental_maternal_deaths_averted": 35.67708050084184,
+        "maternal_yll": 2017.2859409784255,
+        "maternal_yld": 260.08172930594424,
+        "pbi_deaths_averted": 437.6065683658491,
+        "pbi_dalys_averted": 36999.63535533254,
+        "total_dalys_averted": 39277.00302561691
+      },
+      "lifetime": {
+        "pregnancies_averted": 61327.31791688741,
+        "cyp": 124760.83333333333,
+        "abortions_averted": 19089.191011663755,
+        "unsafe_abortions_averted": 9051.559880382627,
+        "safe_abortions_averted": 10037.631131281129,
+        "births_averted": 33667.21295626104,
+        "child_deaths_averted": 1217.1655656854696,
+        "child_dalys_averted": 102911.34857870644
+      }
+    },
+    {
+      "country": "Mozambique",
+      "project": "MZ-446 GAC Supporting FP Abortion Services",
+      "annual": {
+        "users": 83630.27709865401,
+        "pregnancies_averted": 38125.85565868486,
+        "incremental_pregnancies_averted": 38125.85565868486,
+        "cyp": 216374.82499999998,
+        "incremental_cyp": 216374.82499999998,
+        "births_averted": 15290.7226919739,
+        "incremental_births_averted": 15290.7226919739,
+        "maternal_deaths_averted": 36.23514573060741,
+        "incremental_maternal_deaths_averted": 36.23514573060741,
+        "maternal_yll": 2124.7837895940315,
+        "maternal_yld": 316.8615846950367,
+        "pbi_deaths_averted": 722.8171997430923,
+        "pbi_dalys_averted": 61114.19423827845,
+        "total_dalys_averted": 63555.83961256751
+      },
+      "lifetime": {
+        "pregnancies_averted": 105117.96984747854,
+        "cyp": 216374.82499999998,
+        "abortions_averted": 50240.64858179575,
+        "unsafe_abortions_averted": 38224.89715475123,
+        "safe_abortions_averted": 12015.751427044524,
+        "births_averted": 42158.522060997406,
+        "child_deaths_averted": 1992.9015439821396,
+        "child_dalys_averted": 168499.8255436899
+      }
+    },
+    {
+      "country": "Mozambique",
+      "project": "MC-494 FC2 Educ&Promot VIII",
+      "annual": {
+        "users": 1171.2551020408162,
+        "pregnancies_averted": 300.179081632653,
+        "incremental_pregnancies_averted": 300.179081632653,
+        "cyp": 956.525,
+        "incremental_cyp": 956.525,
+        "births_averted": 120.3895628275749,
+        "incremental_births_averted": 120.3895628275749,
+        "maternal_deaths_averted": 0.28529281717933985,
+        "incremental_maternal_deaths_averted": 0.28529281717933985,
+        "maternal_yll": 16.729215268982266,
+        "maternal_yld": 2.4947694380927685,
+        "pbi_deaths_averted": 5.691009407096198,
+        "pbi_dalys_averted": 481.17484536998353,
+        "total_dalys_averted": 500.39883007705856
+      },
+      "lifetime": {
+        "pregnancies_averted": 300.179081632653,
+        "cyp": 956.525,
+        "abortions_averted": 143.469206775915,
+        "unsafe_abortions_averted": 109.15654611732464,
+        "safe_abortions_averted": 34.312660658590374,
+        "births_averted": 120.3895628275749,
+        "child_deaths_averted": 5.691009407096198,
+        "child_dalys_averted": 481.17484536998353
+      }
+    },
+    {
+      "country": "Mozambique",
+      "project": "MZ-497  MAIS ESCOLHAS Project",
+      "annual": {
+        "users": 56332.14957473268,
+        "pregnancies_averted": 23190.67590898406,
+        "incremental_pregnancies_averted": 23190.67590898406,
+        "cyp": 103468.00000000001,
+        "incremental_cyp": 103468.00000000001,
+        "births_averted": 9300.832420345658,
+        "incremental_births_averted": 9300.832420345658,
+        "maternal_deaths_averted": 22.040620640127305,
+        "incremental_maternal_deaths_averted": 22.040620640127305,
+        "maternal_yll": 1292.4345274310863,
+        "maternal_yld": 192.73624661577438,
+        "pbi_deaths_averted": 439.6653958601194,
+        "pbi_dalys_averted": 37173.7092199731,
+        "total_dalys_averted": 38658.87999401996
+      },
+      "lifetime": {
+        "pregnancies_averted": 47687.051125443526,
+        "cyp": 103468.00000000001,
+        "abortions_averted": 22791.806015391805,
+        "unsafe_abortions_averted": 17340.827905336173,
+        "safe_abortions_averted": 5450.978110055632,
+        "births_averted": 19125.327475530063,
+        "child_deaths_averted": 904.0851716765842,
+        "child_dalys_averted": 76440.40126525519
+      }
+    },
+    {
+      "country": "Mozambique",
+      "project": "MZ-511 COF MEDICAL ABORTION COMBIPACK SCALE-UP project",
+      "annual": {
+        "users": 7928.837361263807,
+        "pregnancies_averted": 3684.1242329324796,
+        "incremental_pregnancies_averted": 3684.1242329324796,
+        "cyp": 22392.058333333334,
+        "incremental_cyp": 22392.058333333334,
+        "births_averted": 1477.5516781278923,
+        "incremental_births_averted": 1477.5516781278923,
+        "maternal_deaths_averted": 3.5014238018697754,
+        "incremental_maternal_deaths_averted": 3.5014238018697754,
+        "maternal_yll": 205.31912828564444,
+        "maternal_yld": 30.6185244237123,
+        "pbi_deaths_averted": 69.84625828187329,
+        "pbi_dalys_averted": 5905.501137732386,
+        "total_dalys_averted": 6141.438790441743
+      },
+      "lifetime": {
+        "pregnancies_averted": 10888.08241732759,
+        "cyp": 22392.058333333334,
+        "abortions_averted": 5203.908744168979,
+        "unsafe_abortions_averted": 3959.3214292350176,
+        "safe_abortions_averted": 1244.5873149339614,
+        "births_averted": 4366.764916206892,
+        "child_deaths_averted": 206.42404235908515,
+        "child_dalys_averted": 17453.15278146065
+      }
+    },
+    {
+      "country": "Mozambique",
+      "project": "MZ-520 Futuros Com Escolha (FCE)",
+      "annual": {
+        "users": 64858.49484314879,
+        "pregnancies_averted": 27803.96853967026,
+        "incremental_pregnancies_averted": 27803.96853967026,
+        "cyp": 136303.09166666667,
+        "incremental_cyp": 136303.09166666667,
+        "births_averted": 11151.035572354933,
+        "incremental_births_averted": 11151.035572354933,
+        "maternal_deaths_averted": 26.425134190914267,
+        "incremental_maternal_deaths_averted": 26.425134190914267,
+        "maternal_yll": 1549.5369380914155,
+        "maternal_yld": 231.07703106157024,
+        "pbi_deaths_averted": 527.1274922064986,
+        "pbi_dalys_averted": 44568.62946605945,
+        "total_dalys_averted": 46349.24343521243
+      },
+      "lifetime": {
+        "pregnancies_averted": 63917.26779938418,
+        "cyp": 136303.09166666667,
+        "abortions_averted": 30548.96317420097,
+        "unsafe_abortions_averted": 23242.752800393413,
+        "safe_abortions_averted": 7306.210373807557,
+        "births_averted": 25634.60413579947,
+        "child_deaths_averted": 1211.7892104398184,
+        "child_dalys_averted": 102456.77774268664
+      }
+    },
+    {
+      "country": "Niger",
+      "project": "NE-509 Jagorantin Matassa project",
+      "annual": {
+        "users": 14509.16606595081,
+        "pregnancies_averted": 5972.566976704866,
+        "incremental_pregnancies_averted": 5972.566976704866,
+        "cyp": 24101.983333333337,
+        "incremental_cyp": 24101.983333333337,
+        "births_averted": 3200.923807131006,
+        "incremental_births_averted": 3200.923807131006,
+        "maternal_deaths_averted": 15.00837250631354,
+        "incremental_maternal_deaths_averted": 15.00837250631354,
+        "maternal_yll": 863.1385077866734,
+        "maternal_yld": 44.22973047942427,
+        "pbi_deaths_averted": 184.95968126928295,
+        "pbi_dalys_averted": 15638.341051317873,
+        "total_dalys_averted": 16545.70928958397
+      },
+      "lifetime": {
+        "pregnancies_averted": 11194.360313479976,
+        "cyp": 24101.983333333337,
+        "abortions_averted": 3589.4734280043886,
+        "unsafe_abortions_averted": 3042.6766036502013,
+        "safe_abortions_averted": 546.7968243541873,
+        "births_averted": 5999.479716640977,
+        "child_deaths_averted": 346.66925020187693,
+        "child_dalys_averted": 29310.885104568693
+      }
+    },
+    {
+      "country": "Nigeria",
+      "project": "MC-494 FC2 Educ&Promot VIII",
+      "annual": {
+        "users": 18.367346938775512,
+        "pregnancies_averted": 4.224489795918369,
+        "incremental_pregnancies_averted": 4.224489795918369,
+        "cyp": 15.0,
+        "incremental_cyp": 15.0,
+        "births_averted": 1.6687946908410165,
+        "incremental_births_averted": 1.6687946908410165,
+        "maternal_deaths_averted": 0.021741305429575697,
+        "incremental_maternal_deaths_averted": 0.021741305429575697,
+        "maternal_yll": 1.2373420297884488,
+        "maternal_yld": 0.15212401064873501,
+        "pbi_deaths_averted": 0.09352546807539924,
+        "pbi_dalys_averted": 7.907578325775006,
+        "total_dalys_averted": 9.297044366212189
+      },
+      "lifetime": {
+        "pregnancies_averted": 4.224489795918369,
+        "cyp": 15.0,
+        "abortions_averted": 2.0381150734828632,
+        "unsafe_abortions_averted": 1.7276419993115308,
+        "safe_abortions_averted": 0.3104730741713324,
+        "births_averted": 1.6687946908410165,
+        "child_deaths_averted": 0.09352546807539924,
+        "child_dalys_averted": 7.907578325775006
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-411 Maamuzi Yako Kesho Yako 3",
+      "annual": {
+        "users": 11697.621599862972,
+        "pregnancies_averted": 4892.663146659663,
+        "incremental_pregnancies_averted": 4892.663146659663,
+        "cyp": 31271.975,
+        "incremental_cyp": 31271.975,
+        "births_averted": 2474.1351406191834,
+        "incremental_births_averted": 2474.1351406191834,
+        "maternal_deaths_averted": 8.63159724241387,
+        "incremental_maternal_deaths_averted": 8.63159724241387,
+        "maternal_yll": 491.8352951687059,
+        "maternal_yld": 56.48519207910402,
+        "pbi_deaths_averted": 87.71659428645364,
+        "pbi_dalys_averted": 7416.438046919655,
+        "total_dalys_averted": 7964.758534167465
+      },
+      "lifetime": {
+        "pregnancies_averted": 14540.73745739948,
+        "cyp": 31271.975,
+        "abortions_averted": 5195.995152251344,
+        "unsafe_abortions_averted": 3953.3004831342964,
+        "safe_abortions_averted": 1242.6946691170474,
+        "births_averted": 7352.999467872867,
+        "child_deaths_averted": 260.68910324377003,
+        "child_dalys_averted": 22041.263679260755
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-457 DFID SuFP",
+      "annual": {
+        "users": 45704.54958779537,
+        "pregnancies_averted": 21859.27702880349,
+        "incremental_pregnancies_averted": 21859.27702880349,
+        "cyp": 139721.01666666663,
+        "incremental_cyp": 139721.01666666663,
+        "births_averted": 11053.85836390883,
+        "incremental_births_averted": 11053.85836390883,
+        "maternal_deaths_averted": 38.563961929771864,
+        "incremental_maternal_deaths_averted": 38.563961929771864,
+        "maternal_yll": 2197.405308186024,
+        "maternal_yld": 252.362654993996,
+        "pbi_deaths_averted": 391.8972708840217,
+        "pbi_dalys_averted": 33134.91425324403,
+        "total_dalys_averted": 35584.68221642405
+      },
+      "lifetime": {
+        "pregnancies_averted": 69943.30050585681,
+        "cyp": 139721.01666666663,
+        "abortions_averted": 24993.577624630823,
+        "unsafe_abortions_averted": 19016.0151431042,
+        "safe_abortions_averted": 5977.562481526624,
+        "births_averted": 35369.11748166694,
+        "child_deaths_averted": 1253.956777653166,
+        "child_dalys_averted": 106022.04555057519
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-517 KAMACO project",
+      "annual": {
+        "users": 6988.529379357162,
+        "pregnancies_averted": 3176.883739691154,
+        "incremental_pregnancies_averted": 3176.883739691154,
+        "cyp": 19920.85,
+        "incremental_cyp": 19920.85,
+        "births_averted": 1606.495166829093,
+        "incremental_births_averted": 1606.495166829093,
+        "maternal_deaths_averted": 5.604632917700249,
+        "incremental_maternal_deaths_averted": 5.604632917700249,
+        "maternal_yll": 319.3564537330593,
+        "maternal_yld": 36.67673062102176,
+        "pbi_deaths_averted": 56.95577515488105,
+        "pbi_dalys_averted": 4815.610789345193,
+        "total_dalys_averted": 5171.643973699273
+      },
+      "lifetime": {
+        "pregnancies_averted": 9833.130574602996,
+        "cyp": 19920.85,
+        "abortions_averted": 3513.776309267693,
+        "unsafe_abortions_averted": 2673.4077253776986,
+        "safe_abortions_averted": 840.3685838899942,
+        "births_averted": 4972.4440795667315,
+        "child_deaths_averted": 176.29023280849464,
+        "child_dalys_averted": 14905.339183958222
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-518 HER Future Project",
+      "annual": {
+        "users": 10655.649190648306,
+        "pregnancies_averted": 4955.282854570162,
+        "incremental_pregnancies_averted": 4955.282854570162,
+        "cyp": 29689.05833333333,
+        "incremental_cyp": 29689.05833333333,
+        "births_averted": 2505.800843977987,
+        "incremental_births_averted": 2505.800843977987,
+        "maternal_deaths_averted": 8.742070430924722,
+        "incremental_maternal_deaths_averted": 8.742070430924722,
+        "maternal_yll": 498.130145560065,
+        "maternal_yld": 57.20812887717008,
+        "pbi_deaths_averted": 88.83925230489326,
+        "pbi_dalys_averted": 7511.358782378726,
+        "total_dalys_averted": 8066.69705681596
+      },
+      "lifetime": {
+        "pregnancies_averted": 14732.04440548352,
+        "cyp": 29689.05833333333,
+        "abortions_averted": 5264.356882717142,
+        "unsafe_abortions_averted": 4005.31255284557,
+        "safe_abortions_averted": 1259.0443298715722,
+        "births_averted": 7449.740083098438,
+        "child_deaths_averted": 264.1188905490179,
+        "child_dalys_averted": 22331.252195919464
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-519 Maternal Health Strengthening Initiative",
+      "annual": {
+        "users": 768.7567867337764,
+        "pregnancies_averted": 387.6981904274186,
+        "incremental_pregnancies_averted": 387.6981904274186,
+        "cyp": 2632.2999999999997,
+        "incremental_cyp": 2632.2999999999997,
+        "births_averted": 196.05227013141604,
+        "incremental_births_averted": 196.05227013141604,
+        "maternal_deaths_averted": 0.6839740507512473,
+        "incremental_maternal_deaths_averted": 0.6839740507512473,
+        "maternal_yll": 38.973386928431154,
+        "maternal_yld": 4.475927751119529,
+        "pbi_deaths_averted": 6.950726803771867,
+        "pbi_dalys_averted": 587.6839512589114,
+        "total_dalys_averted": 631.133265938462
+      },
+      "lifetime": {
+        "pregnancies_averted": 1327.0944756264528,
+        "cyp": 2632.2999999999997,
+        "abortions_averted": 474.22467272631843,
+        "unsafe_abortions_averted": 360.8072318910569,
+        "safe_abortions_averted": 113.41744083526152,
+        "births_averted": 671.0887258426237,
+        "child_deaths_averted": 23.792401849245262,
+        "child_dalys_averted": 2011.6475763536869
+      }
+    },
+    {
+      "country": "Tanzania",
+      "project": "TZ-504 cPAC Bergstrom project",
+      "annual": {
+        "users": 542.8461538461538,
+        "pregnancies_averted": 189.99615384615385,
+        "incremental_pregnancies_averted": 189.99615384615385,
+        "cyp": 470.46666666666664,
+        "incremental_cyp": 470.46666666666664,
+        "births_averted": 96.07776924806073,
+        "incremental_births_averted": 96.07776924806073,
+        "maternal_deaths_averted": 0.3351896969909628,
+        "incremental_maternal_deaths_averted": 0.3351896969909628,
+        "maternal_yll": 19.099376271517954,
+        "maternal_yld": 2.1934821430774294,
+        "pbi_deaths_averted": 3.406287137157164,
+        "pbi_dalys_averted": 288.00157744663824,
+        "total_dalys_averted": 309.29443586123364
+      },
+      "lifetime": {
+        "pregnancies_averted": 189.99615384615385,
+        "cyp": 470.46666666666664,
+        "abortions_averted": 67.89333052902627,
+        "unsafe_abortions_averted": 51.65569414854079,
+        "safe_abortions_averted": 16.237636380485483,
+        "births_averted": 96.07776924806073,
+        "child_deaths_averted": 3.406287137157164,
+        "child_dalys_averted": 288.00157744663824
+      }
+    },
+    {
+      "country": "Uganda",
+      "project": "UG-507 EMPOWER",
+      "annual": {
+        "users": 507725.31546854426,
+        "pregnancies_averted": 234758.25506549058,
+        "incremental_pregnancies_averted": 234758.25506549058,
+        "cyp": 1360859.0,
+        "incremental_cyp": 1360859.0,
+        "births_averted": 131091.74699403776,
+        "incremental_births_averted": 131091.74699403776,
+        "maternal_deaths_averted": 421.5128179823356,
+        "incremental_maternal_deaths_averted": 421.5128179823356,
+        "maternal_yll": 24861.975988074435,
+        "maternal_yld": 6881.939290044786,
+        "pbi_deaths_averted": 5554.805715273534,
+        "pbi_dalys_averted": 469658.82322637725,
+        "total_dalys_averted": 501402.73850449646
+      },
+      "lifetime": {
+        "pregnancies_averted": 667737.3984960738,
+        "cyp": 1360859.0,
+        "abortions_averted": 199874.28698408272,
+        "unsafe_abortions_averted": 152071.56514723308,
+        "safe_abortions_averted": 47802.72183684964,
+        "births_averted": 372872.34937780845,
+        "child_deaths_averted": 15799.876841106732,
+        "child_dalys_averted": 1335879.5869155743
+      }
+    },
+    {
+      "country": "Bangladesh",
+      "project": "BD-508 HIUD pre-scale up project",
+      "annual": {
+        "users": 176.06304904274847,
+        "pregnancies_averted": 88.86324636505218,
+        "incremental_pregnancies_averted": 88.86324636505218,
+        "cyp": 902.4,
+        "incremental_cyp": 902.4,
+        "births_averted": 25.796299295409185,
+        "incremental_births_averted": 25.796299295409185,
+        "maternal_deaths_averted": 0.04825448871180361,
+        "incremental_maternal_deaths_averted": 0.04825448871180361,
+        "maternal_yll": 2.8920597708149542,
+        "maternal_yld": 0.17826257036798593,
+        "pbi_deaths_averted": 0.33937676009069323,
+        "pbi_dalys_averted": 28.69430506566811,
+        "total_dalys_averted": 31.76462740685105
+      },
+      "lifetime": {
+        "pregnancies_averted": 318.76631375175793,
+        "cyp": 902.4,
+        "abortions_averted": 192.45452318507174,
+        "unsafe_abortions_averted": 141.4850597192605,
+        "safe_abortions_averted": 50.96946346581123,
+        "births_averted": 92.53534583976851,
+        "child_deaths_averted": 1.2173973291805191,
+        "child_dalys_averted": 102.93094418221288
+      }
+    },
+    {
+      "country": "Pakistan",
+      "project": "PK-484 BMGF HSS Project",
+      "annual": {
+        "users": 200751.45001143037,
+        "pregnancies_averted": 74483.10882589791,
+        "incremental_pregnancies_averted": 74483.10882589791,
+        "cyp": 261468.615,
+        "incremental_cyp": 261468.615,
+        "births_averted": 20846.72714313608,
+        "incremental_births_averted": 20846.72714313608,
+        "maternal_deaths_averted": 50.29394705267775,
+        "incremental_maternal_deaths_averted": 50.29394705267775,
+        "maternal_yll": 2971.697292812358,
+        "maternal_yld": 153.33213909436245,
+        "pbi_deaths_averted": 531.9965346962687,
+        "pbi_dalys_averted": 44980.307008569514,
+        "total_dalys_averted": 48105.33644047623
+      },
+      "lifetime": {
+        "pregnancies_averted": 112069.47469800254,
+        "cyp": 261468.615,
+        "abortions_averted": 68635.67046466745,
+        "unsafe_abortions_averted": 39667.4089901432,
+        "safe_abortions_averted": 28968.261474524246,
+        "births_averted": 31366.598372858494,
+        "child_deaths_averted": 800.4576221963272,
+        "child_dalys_averted": 67678.69195669946
+      }
+    }
+  ]
+}
