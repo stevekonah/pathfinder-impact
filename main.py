@@ -18,7 +18,7 @@ from impact_v5.security import router as v5_router
 
 ROOT=os.path.dirname(os.path.abspath(__file__)); DB=os.path.join(ROOT,'data','impact_v4.sqlite3')
 os.makedirs(os.path.dirname(DB),exist_ok=True); os.makedirs(os.path.join(ROOT,'exports'),exist_ok=True)
-app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.0.0',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
+app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.0.0-rc10.16b',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
 app.mount('/static',StaticFiles(directory=os.path.join(ROOT,'static')),name='static')
 app.include_router(v5_router)
 from impact_v5.performance import router as performance_router
@@ -91,10 +91,10 @@ def home():
     return RedirectResponse('/v5')
 @app.get('/v5',response_class=HTMLResponse)
 def v5_console():
-    with open(os.path.join(ROOT,'static','v5_console.html'),encoding='utf-8') as f:return f.read()
+    with open(os.path.join(ROOT,'static','v5_console.html'),encoding='utf-8') as f:return HTMLResponse(f.read(), headers={'Cache-Control':'no-store'})
 
 @app.get('/api/health')
-def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.16','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
+def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.16b','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
 @app.get('/api/method-categories')
 def categories(): return {'categories':['short_term','lapm','permanent'],'definitions':{'short_term':'Annual service units divided by units required for one year of coverage.','lapm':'Cohort continuation curve with average start/end users per year.','permanent':'Survival-traced cohort with age-out at 50.'}}
 @app.post('/api/calculate')

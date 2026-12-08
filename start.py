@@ -4,9 +4,15 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
 def initialise():
-    target=Path(os.environ.get('IMPACT_V5_DB', str(ROOT/'data/impact_v5.sqlite3'))).resolve()
+    legacy=Path(os.environ.get('IMPACT_V5_DB', str(ROOT/'data/impact_v5.sqlite3'))).resolve()
+    target=Path(os.environ.get('IMPACT_UAT_DB', str(legacy.parent/'impact_fy26_uat.sqlite3'))).resolve()
     os.environ['IMPACT_V5_DB']=str(target)
-    if target.exists(): return target
+    os.environ['IMPACT_UAT_DB']=str(target)
+    if target.exists():
+        with sqlite3.connect(f'file:{target}?mode=ro', uri=True) as c:
+            if not c.execute("select 1 from organisations where slug='pathfinder-fy26-uat'").fetchone():
+                raise RuntimeError('Existing UAT database has no FY26 organisation; choose a new IMPACT_UAT_DB path.')
+        return target
     password=os.environ.get('IMPACT_UAT_PASSWORD','')
     if not 12 <= len(password) <= 1024: raise RuntimeError('Set IMPACT_UAT_PASSWORD (12 or more characters) before first launch.')
     target.parent.mkdir(parents=True,exist_ok=True)

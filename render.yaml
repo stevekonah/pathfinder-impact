@@ -10,8 +10,8 @@ services:
       mountPath: /var/data
       sizeGB: 1
     envVars:
-      - key: IMPACT_V5_DB
-        value: /var/data/impact_v5.sqlite3
+      - key: IMPACT_UAT_DB
+        value: /var/data/impact_fy26_uat.sqlite3
       - key: IMPACT_UAT_PASSWORD
         sync: false
       - key: IMPACT_V5_BOOTSTRAP_KEY

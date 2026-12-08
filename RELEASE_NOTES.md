@@ -85,3 +85,6 @@ Offline SQLite backup and verified restore for main and tenant profile databases
 
 ## RC10.16
 FY26 private UAT loader and country/method mapping regression; separate populated database and executed UAT report. Provisional estimates, not production certification.
+
+## RC10.16b
+Corrected stale frontend version and isolated FY26 startup database. 79 tests passed; authenticated FY26 executive API returned 23 projects. Existing databases preserved.
