@@ -1,0 +1,5 @@
+........................................................................ [ 97%]
+..                                                                       [100%]
+74 passed in 7.34s
+
+JavaScript syntax checks: spatial.js, sensitivity.js, v5_console.js passed (node --check).

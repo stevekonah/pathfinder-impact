@@ -82,7 +82,10 @@ def permanent_cohort_users(services, wastage, annual_survival, median_age):
     cohort exits when median age reaches 50. Male partner interpretation follows paper.
     """
     _check_nonnegative('median_age',median_age)
+    if not 15 <= median_age < 50: raise ValueError('median_age must be in [15,50) for permanent methods')
     if not annual_survival: raise ValueError('annual_survival curve is required for permanent methods')
+    if len(annual_survival) < math.ceil(50-median_age): raise ValueError('Survival curve must cover all years until age 50')
+    for survival in annual_survival: _check_share('annual_survival', survival)
     base=apply_wastage(services,wastage); out=[]; users=base
     for age_idx, survival in enumerate(annual_survival):
         age=median_age+age_idx
@@ -93,6 +96,7 @@ def permanent_cohort_users(services, wastage, annual_survival, median_age):
     return out
 
 def fertility_discount(age):
+    if not math.isfinite(age) or age < 15: raise ValueError('fertility age must be finite and at least 15')
     band=max((a for a in AGE_DISCOUNTS if a<=age),default=15)
     return AGE_DISCOUNTS[band] if age < 50 else 0.0
 
@@ -102,7 +106,9 @@ def birth_coefficient(setup: Setup):
     _check_share('abortion_share',a)
     if sb is None or not 0<=sb<1000: raise ValueError('stillbirth_rate_per_1000 must be in [0,1000)')
     s=sb/(1000-sb)
-    return (1-a-a*mpa)/(1+late+s*late+s)
+    result=(1-a-a*mpa)/(1+late+s*late+s)
+    if not 0 <= result <= 1: raise ValueError("Pregnancy outcome assumptions imply an invalid live birth share")
+    return result
 
 def maternal_death_coefficient(mmr, setup: Setup, q1):
     """Directly parameterised MMR live-birth adjustment from methodology 3.3.4.
@@ -173,6 +179,9 @@ def run_model(setup: Setup, methods: List[MethodInput], start_year: int, end_yea
         lifespan[m.method_name]=cohorts
         method_detail.append({'method_name':m.method_name,'category':m.category,'cohorts':cohorts,'service_lifespan_pregnancies_averted':lifetime_preg})
     # Downstream outcomes require full, explicit assumption set. Never fabricate blanks.
+    for key in ('maternal_yll_per_death','maternal_yld_to_yll_ratio','pbi_deaths_per_birth','pbi_yll_per_death','safe_abortion_mortality_per_100000'):
+        value=getattr(setup,key)
+        if value is not None: _check_nonnegative(key,value)
     outcomes_status='not_calculated'
     if all(getattr(setup,k) is not None for k in ['abortion_share','miscarriages_per_abortion','miscarriages_per_late_pregnancy','stillbirth_rate_per_1000','national_mmr_by_year']):
         q1=birth_coefficient(setup); outcomes_status='calculated'
@@ -215,6 +224,7 @@ def run_model(setup: Setup, methods: List[MethodInput], start_year: int, end_yea
             if setup.unsafe_abortion_share is not None:
                 _check_share('unsafe_abortion_share',setup.unsafe_abortion_share)
                 row['unsafe_abortions_averted']=row['abortions_averted']*setup.unsafe_abortion_share
+                row['safe_abortions_averted']=row['abortions_averted']-row['unsafe_abortions_averted']
         if all(getattr(setup,k) is not None for k in ('abortion_share','miscarriages_per_abortion','miscarriages_per_late_pregnancy','stillbirth_rate_per_1000')):
             row['births_averted']=p*birth_coefficient(setup)
             if setup.pbi_deaths_per_birth is not None:
