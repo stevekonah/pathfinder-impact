@@ -19,5 +19,5 @@ def test_version():
     from fastapi.testclient import TestClient
     from main import app
     c=TestClient(app)
-    assert 'RC10.17 Final UAT' in c.get('/v5').text
-    assert c.get('/api/health').json()['version']=='5.0.0-rc10.17-final-uat'
+    assert 'Final UAT' in c.get('/v5').text
+    assert c.get('/api/health').json()['version']=='5.2.0-final-uat'

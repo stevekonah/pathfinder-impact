@@ -18,7 +18,7 @@ from impact_v5.security import router as v5_router
 
 ROOT=os.path.dirname(os.path.abspath(__file__)); DB=os.path.join(ROOT,'data','impact_v4.sqlite3')
 os.makedirs(os.path.dirname(DB),exist_ok=True); os.makedirs(os.path.join(ROOT,'exports'),exist_ok=True)
-app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.0.0-rc10.17-final-uat',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
+app=FastAPI(title='Pathfinder IMPACT V5 Foundation',version='5.2.0-final-uat',description='Input-driven family planning impact estimation engine with explicit assumption governance.')
 app.mount('/static',StaticFiles(directory=os.path.join(ROOT,'static')),name='static')
 app.include_router(v5_router)
 from impact_v5.performance import router as performance_router
@@ -57,6 +57,18 @@ from impact_v5.cost_engine import router as cost_router
 app.include_router(cost_router)
 from impact_v5.unified_engine import router as unified_router
 app.include_router(unified_router)
+from impact_v5.quick_analysis import router as quick_router
+app.include_router(quick_router)
+from impact_v5.national_planning import router as national_planning_router
+app.include_router(national_planning_router)
+from impact_v5.organisation_planning import router as organisation_planning_router
+app.include_router(organisation_planning_router)
+from impact_v5.market_planning import router as market_planning_router
+app.include_router(market_planning_router)
+from impact_v5.planning_data import router as planning_data_router
+app.include_router(planning_data_router)
+from impact_v5.planning_workflow import router as planning_workflow_router
+app.include_router(planning_workflow_router)
 from impact_v5.context_versions import router as context_versions_router
 app.include_router(context_versions_router)
 
@@ -110,7 +122,7 @@ def v5_console():
     with open(os.path.join(ROOT,'static','v5_console.html'),encoding='utf-8') as f:return HTMLResponse(f.read(), headers={'Cache-Control':'no-store'})
 
 @app.get('/api/health')
-def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.0.0-rc10.17-final-uat','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
+def health(): return {'status':'ok','application':'Pathfinder IMPACT','version':'5.2.0-final-uat','engine':'input-driven','v5_services':'organisation-security,targets,finance,issues,audit'}
 @app.get('/api/method-categories')
 def categories(): return {'categories':['short_term','lapm','permanent'],'definitions':{'short_term':'Annual service units divided by units required for one year of coverage.','lapm':'Cohort continuation curve with average start/end users per year.','permanent':'Survival-traced cohort with age-out at 50.'}}
 @app.post('/api/calculate')

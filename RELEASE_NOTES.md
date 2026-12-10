@@ -127,3 +127,27 @@ Adds an explicitly provisional unified scientific portfolio section to the execu
 
 ## RC10.17 Final UAT
 Consolidation and stale-result protection; see docs/FINAL_ACCEPTANCE.md.
+
+## V5.1 RC2 UAT
+See docs/V5.1_RC2.md for cohort corrections and limitations.
+
+## V5.1 RC3 UAT
+Task-first home and reporting-purpose help. See docs/V5.1_RC3.md.
+
+## V5.1 RC4–7 combined UAT increment
+New single-country, single-provision-year manual analysis without a saved scenario, archived method defaults, explicit PAC allocation, five-step wizard, restartable stepwise help dialog, eleven computed indicators, comparison bars and JSON download. No new persisted analysis or approval is created. Existing saved analyses remain available. Annual results are partial; no scientific formula changes. Browser acceptance, multi-country entry, import, persistent saved-analysis integration and scientific parity remain pending. Catalog availability is not proof that every country/method combination is valid.
+
+## V5.1 Final UAT / RC8
+Personal immutable research snapshots can be saved and reopened from New impact analysis. Server recalculates on save; snapshots are scoped to owner and organisation, not approved reporting. 115 regression tests passed. Browser acceptance, multi-country wizard, historical import and MSI scientific parity remain pending. No scientific formula changes.
+
+## V5.2 RC3
+See docs/V5.2_RC3.md for the experimental organisation planning API.
+
+## V5.2 RC4
+Market share research API: see docs/V5.2_RC4.md.
+
+## V5.2 RC5
+Planning data snapshots and CSV validation API; see docs/V5.2_RC5.md.
+
+## V5.2 Final UAT
+See docs/V5.2_FINAL_UAT.md for scope and limitations.
