@@ -136,9 +136,9 @@ def run_model(setup: Setup, methods: List[MethodInput], start_year: int, end_yea
         for share_name in ('adopter_share','continuer_share','provider_changer_share'):_check_share(share_name,getattr(m,share_name))
         if sum([m.adopter_share,m.continuer_share,m.provider_changer_share])>1.000001: raise ValueError(f'Client profile shares exceed 100% for {m.method_name}')
         cohorts={}; lifetime_preg=0.0
-        for y in years:
+        for y in sorted(set(years) | {int(k) for k in m.services if int(k)<start_year}):
             services=float(m.services.get(y,0) or 0)
-            if m.cyp_factor is not None:
+            if m.cyp_factor is not None and y in annual:
                 _check_nonnegative(f'{m.method_name}.cyp_factor',m.cyp_factor)
                 annual[y]['cyp'] += apply_wastage(services,m.wastage_rate)*m.cyp_factor
                 annual[y]['incremental_cyp'] += apply_wastage(services,m.wastage_rate)*m.cyp_factor*(m.adopter_share+m.continuer_share)
@@ -146,8 +146,9 @@ def run_model(setup: Setup, methods: List[MethodInput], start_year: int, end_yea
                 if m.units_per_year is None or m.effectiveness is None: raise ValueError(f'{m.method_name}: units_per_year and effectiveness required')
                 users=short_term_users(services,m.wastage_rate,m.units_per_year)
                 preg=short_term_pregnancies_averted(users,setup.comparison_pregnancy_rate,m.effectiveness)
-                annual[y]['users']+=users; annual[y]['pregnancies_averted']+=preg
-                annual[y]['incremental_pregnancies_averted']+=preg*(m.adopter_share+m.continuer_share)
+                if y in annual:
+                    annual[y]['users']+=users; annual[y]['pregnancies_averted']+=preg
+                    annual[y]['incremental_pregnancies_averted']+=preg*(m.adopter_share+m.continuer_share)
                 cohorts[y]={'users':users,'pregnancies_averted':preg,'service_lifespan_pregnancies_averted':preg}
                 lifetime_preg+=preg
             elif m.category=='lapm':
@@ -205,6 +206,7 @@ def run_model(setup: Setup, methods: List[MethodInput], start_year: int, end_yea
     lifetime={y:{'pregnancies_averted':0.0,'cyp':annual[y]['cyp']} for y in years}
     for method in method_detail:
         for y,cohort in method['cohorts'].items():
+            if y not in lifetime: continue
             lifetime[y]['pregnancies_averted'] += (sum(v['pregnancies_averted'] for v in cohort) if isinstance(cohort,list) else cohort['pregnancies_averted'])
     for y,row in lifetime.items():
         if setup.maternal_death_risk_by_year is not None:

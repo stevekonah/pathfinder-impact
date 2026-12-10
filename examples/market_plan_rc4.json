@@ -1,0 +1,28 @@
+{
+  "country_row": 59,
+  "baseline_year": 2026,
+  "target_year": 2028,
+  "market_size": {
+    "2026": 10000,
+    "2027": 11000,
+    "2028": 12000
+  },
+  "increase_pp": 5,
+  "denominator_source": "synthetic",
+  "market_type": "fp",
+  "population": {
+    "2026": 100000,
+    "2027": 102000,
+    "2028": 104000
+  },
+  "historical_services": {
+    "2026": {
+      "95": 4000
+    }
+  },
+  "history_confirmed": true,
+  "method_mix": {
+    "78": 0.4,
+    "95": 0.6
+  }
+}

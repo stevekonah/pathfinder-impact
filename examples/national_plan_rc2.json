@@ -1,0 +1,20 @@
+{
+  "country_row": 59,
+  "baseline_year": 2026,
+  "target_year": 2028,
+  "population": {
+    "2026": 100000,
+    "2027": 102000,
+    "2028": 104000
+  },
+  "baseline_cpr": {
+    "78": 0.1,
+    "95": 0.2
+  },
+  "method_mix": {
+    "78": 0.4,
+    "95": 0.6
+  },
+  "goal": "cpr",
+  "increase": 5
+}

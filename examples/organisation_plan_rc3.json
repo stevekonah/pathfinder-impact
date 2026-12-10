@@ -1,0 +1,35 @@
+{
+  "country_row": 59,
+  "baseline_year": 2026,
+  "target_year": 2028,
+  "population": {
+    "2026": 100000,
+    "2027": 102000,
+    "2028": 104000
+  },
+  "historical_services": {
+    "2026": {
+      "95": 4000
+    }
+  },
+  "history_confirmed": true,
+  "baseline_contribution_confirmed": true,
+  "method_mix": {
+    "78": 0.4,
+    "95": 0.6
+  },
+  "goal": "additional_users",
+  "increase": 1000,
+  "client_profiles": {
+    "2027": {
+      "adopters": 0.4,
+      "continuers": 0.11,
+      "provider_changers": 0.49
+    },
+    "2028": {
+      "adopters": 0.4,
+      "continuers": 0.11,
+      "provider_changers": 0.49
+    }
+  }
+}

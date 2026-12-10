@@ -1,0 +1,83 @@
+{
+  "status": "experimental_organisation_plan",
+  "baseline_users": 1000.0,
+  "baseline_cpr": 0.01,
+  "baseline_source": "user_confirmed_history",
+  "population_basis": "all",
+  "history": {
+    "2026": {
+      "95": 4000.0
+    }
+  },
+  "years": [
+    {
+      "year": 2027,
+      "continuing_users": 0,
+      "achieved_users": 2941.176470588235,
+      "services": {
+        "78": 1244.326754422659,
+        "95": 7058.823529411764
+      },
+      "service_lifespan_impacts": {
+        "cyp": 6493.1475491590445,
+        "pregnancies_averted": 3058.798245261874,
+        "births_averted": 1401.242275231439,
+        "abortions_averted": 1257.359832398376,
+        "unsafe_abortions_averted": 1065.8218875672367,
+        "maternal_deaths_averted": 3.9128719856381853,
+        "child_deaths_averted": 67.92393567514567,
+        "maternal_dalys_averted": 243.05847864259917,
+        "child_dalys_averted": 5742.968761333566,
+        "total_dalys_averted": 5986.027239976165,
+        "healthcare_costs_saved": 147614.9923175576
+      },
+      "target_contribution_users": 1500.0,
+      "continuing_contribution_users": 0,
+      "maintenance_gap": 1000.0,
+      "growth_gap": 500.0,
+      "new_user_equivalents": 2941.176470588235,
+      "maintained_users": 1000.0,
+      "increasing_users": 500.0,
+      "contribution_users": 1500.0,
+      "contribution_cpr": 0.014705882352941176,
+      "additional_national_users": 500.0,
+      "contribution_residual": 0.0,
+      "programme_users": 2941.176470588235
+    },
+    {
+      "year": 2028,
+      "continuing_users": 1048.1589796226822,
+      "achieved_users": 3921.5686274509803,
+      "services": {
+        "78": 1215.65657041104,
+        "95": 6896.183154787916
+      },
+      "service_lifespan_impacts": {
+        "cyp": 6343.540756258931,
+        "pregnancies_averted": 2988.321332156551,
+        "births_averted": 1368.9566446822635,
+        "abortions_averted": 1228.3893568897904,
+        "unsafe_abortions_averted": 1041.2645841647702,
+        "maternal_deaths_averted": 3.711021998665985,
+        "child_deaths_averted": 66.35891930972699,
+        "maternal_dalys_averted": 230.5200283872455,
+        "child_dalys_averted": 5610.646627637417,
+        "total_dalys_averted": 5841.166656024662,
+        "healthcare_costs_saved": 144213.83665038584
+      },
+      "target_contribution_users": 2000.0,
+      "continuing_contribution_users": 534.561079607568,
+      "maintenance_gap": 965.438920392432,
+      "growth_gap": 500.0,
+      "new_user_equivalents": 2873.409647828298,
+      "maintained_users": 965.438920392432,
+      "increasing_users": 500.0,
+      "contribution_users": 2000.0,
+      "contribution_cpr": 0.019230769230769232,
+      "additional_national_users": 1000.0,
+      "contribution_residual": 0.0,
+      "programme_users": 3921.5686274509803
+    }
+  ],
+  "notes": "Fractional planning quantities; mix interpreted as annual user equivalents pending MSI client-mix reconciliation. Impacts are provision-cohort lifespan estimates, not national incremental impacts. No approved records changed. Organisation contribution assumes other providers maintain baseline contributions; baseline programme users assumed eligible. Overshoot is possible under fixed client profile. Total service impacts are not incremental national impacts."
+}
