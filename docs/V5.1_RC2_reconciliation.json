@@ -1,0 +1,25 @@
+{
+  "projects": 23,
+  "synthetic": {
+    "expected_annual_users": 4600,
+    "full_window_users": 4600.0,
+    "narrow_window_users": 4600.0,
+    "expected_lifespan_users": 6300,
+    "actual_lifespan_users": 6300.0
+  },
+  "legacy_current_period_upa": 876503.5498050628,
+  "unified_current_cohort_first_year_upa": 876486.6811131468,
+  "unified_lifespan": {
+    "cyp": 4559546.015000001,
+    "pregnancies_averted": 2198309.2639323305,
+    "births_averted": 1127934.0402449928,
+    "abortions_averted": 765316.4057696189,
+    "unsafe_abortions_averted": 653559.1020850989,
+    "maternal_deaths_averted": 4033.591614808764,
+    "child_deaths_averted": 46893.74258320935,
+    "maternal_dalys_averted": 258998.08635153412,
+    "child_dalys_averted": 3964865.9354103496,
+    "total_dalys_averted": 4223864.021761885,
+    "healthcare_costs_saved": 127791688.58137387
+  }
+}

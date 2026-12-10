@@ -1,0 +1,18 @@
+{
+  "projects": 23,
+  "status": "partial_annual_estimate",
+  "pac_share": 0,
+  "results": {
+    "cyp": 4559546.015000001,
+    "pregnancies_averted": 876486.6811131467,
+    "births_averted": 440335.65458919696,
+    "abortions_averted": 315673.01227227703,
+    "unsafe_abortions_averted": 310750.24388814624,
+    "maternal_deaths_averted": 1760.358268451716,
+    "child_deaths_averted": 18157.459307874848,
+    "maternal_dalys_averted": 111786.26988399001,
+    "child_dalys_averted": 1535213.1844808185,
+    "total_dalys_averted": 1646999.4543648087,
+    "healthcare_costs_saved": 51282174.91109026
+  }
+}
